@@ -13,9 +13,9 @@
 * [ELP Model USB100W03M, 720p USB Cameras](http://www.elpcctv.com/hd-720p-usb-cameras-c-85_87.html) which can be purchased on Amazon, AliExpress and eBay. Lenses are standard M12 mount and can be replaced to customize for your machine's geometry. See below for lens and positioning recommendations.
 * Yamaha CL Feeders (available on Aliexpress and [Robotdigg](https://www.robotdigg.com/product/829/CL82-or-CL84-Feeder-4-OpenPnP)) if you want auto feeders. Make sure to get a [mounting block](https://www.robotdigg.com/product/1190/Pick-and-place-machine-Feeder-mounting-block), too. 
 
-## What kind of PC will I need?
+## 어떤 유형의 PC가 필요합니까?
 
-OpenPNP has been used on all manner of computing hardware.  OpenPNP is written in Java and makes use of OpenCV.  Hardware that runs Java and OpenCV well will generally run OpenPNP well.  on Dec 19 2019, Jason said, "an i5 w/ 8GB RAM would be a good minimum requirement."  He also added, "OpenCV performance is not critical at all. Everything else is orders of magnitude slower than OpenCV."  You can run OpenPNP on other things but this is a sensible recommendation for an easy machine to start with.
+OpenPNP는 모든 방식의 컴퓨팅 하드웨어에 사용되어 왔습니다. OpenPNP는 자바로 작성되었으며 OpenCV를 사용합니다. Java와 OpenCV를 잘 실행하는 하드웨어는 일반적으로 OpenPNP를 잘 실행합니다. 2019년 12월 19일 기준, 제이슨은 "8GB RAM을 탑재한 i5가 좋은 최소 요구 사항일 것"이라고 합니다. 그는 또한 "OpenCV 성능은 전혀 중요하지 않습니다. 다른 모든 것이 OpenCV보다 훨씬 느립니다."라고 덧붙였습니다. 다른 것에서도 OpenPNP를 실행할 수 있지만, 시작하기 쉬운 기계로 시작 하시기를 권합니다.
 
 The one hardware constraint worth mentioning has to do with USB Cameras.  In order to use more than one USB camera, you need a machine with more than one USB bus.  On many machines, USB Ports will share a single USB bus.  This does not provide sufficient bandwidth for multiple simultaneous cameras to operate.  Please read the documentation on the [[OpenPnpCaptureCamera]] driver for more details.
 
