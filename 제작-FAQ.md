@@ -33,14 +33,14 @@ M12 렌즈는 가격이 저렴하기 때문에 실험을 위해 몇 가지 크�
 
 [Vision Doctor 광학 기본](https://www.vision-doctor.com/en/optical-basics.html) 페이지와 [렌즈 계산기](https://www.vision-doctor.com/en/optical-calculations.html)는 이 결정에 도움이 될 수 있습니다.
 
-## Mounting Vacuum Hose to NEMA-8 Motors
+## NEMA-8 모터에 진공 호스 장착
 
-Most home built systems use NEMA-8 stepper motors for nozzle rotation. To get vacuum to the nozzle on the motor shaft, there are three common options:
+대부분의 수제작 시스템은 노즐 회전에 NEMA-8 스테퍼 모터를 사용합니다. 모터 샤프트의 노즐을 진공 상태로 만들기 위한 세 가지 일반적인 선택지가 있습니다.
 
-1. Slide the vacuum hose over the back shaft directly: This works fine, and is how many Chinese machines work. The downside to it is that you do not get 360 degree rotation and it puts a little extra load on the motor shaft. Since these motors don't have much torque to begin with, this may cause extra current and heating. But again, it works.
+1. 백 샤프트 위에 진공호스를 곧장 밀어넣기: 많은 중국산 기기에서 사용되는 방식으로, 잘 작동합니다. 단점으로는 360도 회전이 불가능하며 모터 샤프트에 약간의 추가적인 부하를 가한다는 점이 있습니다. 이러한 모터는 시작시 토크가 크지 않기 때문에 추가 전류와 발열이 발생할 수 있습니다. 그러나 다시 강조하듯, 잘 작동하는 방식입니다.
 
-2. Use a rotary fitting coupler: Places like RobotDigg sell a rotary fitting that will mount to the back of the shaft and the hose. The coupler is airtight and puts very little strain on the motor.
+2. 로터리 피팅 커플러 사용: RobotDigg와 같은 곳에서는 샤프트와 호스 뒤쪽에 장착되는 로터리 피팅을 판매합니다. 커플러는 밀폐되어 있고 모터에 거의 부담을 주지 않습니다.
 
-3. Use a "cap": The OpenBuilds reference design includes a [3D printed cap](https://github.com/openpnp/openpnp-openbuilds/blob/1.0/Mechanical/3D%20Printed/STL/OpenPnP-OpenBuilds-C-Mount.stl) for the back of the motor. The cap accepts the vacuum hose and using an o-ring and a little silicone grease creates a very low friction, airtight fitting.
+3. "캡" 활용: OpenBuilds reference 설계에는 [3D 인쇄 캡](https://github.com/openpnp/openpnp-openbuilds/blob/1.0/Mechanical/3D%20Printed/STL/OpenPnP-OpenBuilds-C-Mount.stl)이 포함되어있습니다. 캡은 진공 호스와 결합하며 O링과 약간의 실리콘 구리스를 사용하여 마찰력이 매우 낮고 밀폐된 피팅을 형성합니다.
 
-    A common question for the cap style is whether the bearings of the motors will leak vacuum, and the answer is: No, or not enough to matter. Additionally, you don't have to do anything fancy to the 3D print to make it airtight. Just print and go.
+    캡 스타일에서 모터 베어링의 진공 누출 여부에 대한 질문이 많은데, 답변은 다음과 같습니다 : 아니오, 또는 문제될 수준은 아닙니다. 또한 3D 프린트를 밀폐하기 위해 뭔가 특별히 해줄 것이 없습니다. 그냥 인쇄해서 적용하세요. 
