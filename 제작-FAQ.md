@@ -20,12 +20,12 @@ OpenPNP는 모든 방식의 컴퓨팅 하드웨어에 사용되어 왔습니다.
 한가지 중대한 하드웨어적 제약사항으로 USB 카메라가 있습니다. 두 개 이상의 USB 카메라를 사용하려면 두 개 이상의 USB 버스가 있는 컴퓨터가 필요합니다. 많은 컴퓨터에서 USB 포트는 단일 USB 버스를 공유합니다. 이는 여러 대의 카메라가 동시에 작동하기에 충분한 대역폭을 제공하지 않습니다. 자세한 내용은 [[OpenPnpCaptureCamera]] 드라이버의 설명서를 참조하십시오.
 
 
-## How Far Should Cameras Be Mounted From Objects
+## 카메라를 물체로부터 얼마나 먼곳에 장착해야 하는가
 
-This is a hard to answer question since it's specific to the machine, the camera, the lens, the size of parts you want to place, etc. A good guideline is:
+이것은 기계, 카메라, 렌즈, 배치하고자 하는 부품의 크기 등에 따라 다르기 때문에 답변하기가 어렵습니다. 좋은 지침은 다음과 같습니다:
 
-* Top Camera: 8mm lens, 100mm distance from board.
-* Bottom Camera: 3.2mm or 3.6mm lens, 30-40mm distance from nozzle tip.
+* 상단 카메라: 8mm 렌즈, 보드에서 100mm 거리.
+* 하단 카메라: 3.2mm 또는 3.6mm 렌즈, 노즐 팁에서 30-40mm 거리.
 
 M12 lenses are cheap, so we recommend picking up a couple sizes to experiment with. 
 
