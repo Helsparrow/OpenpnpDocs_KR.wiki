@@ -5,8 +5,8 @@ OpenPnP
 
 * [[빠른 시작]]
 * [하드웨어 제작 FAQ](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Build-FAQ)
-    * [Pick-and-Place Design Comparison](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Pick-and-Place-Design-Comparison)
-    * [Mechanical Issues (aka Debugging)](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Mechanical-Issues-(aka-Debugging))
+    * [픽 앤 플레이스 머신 설계 비교](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Pick-and-Place-Design-Comparison)
+    * [기계적 이슈(디버깅)](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Mechanical-Issues-(aka-Debugging))
 * [[설치 및 교정]]
     * [시작하기 전에](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Setup-and-Calibration_Before-You-Start)
     * [Machine Setup](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Setup-and-Calibration_Machine-Setup)
