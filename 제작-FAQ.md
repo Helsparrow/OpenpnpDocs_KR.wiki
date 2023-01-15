@@ -6,11 +6,11 @@
 
 제작 지침에 대한 현재 권장사항은 다음과 같습니다:
 
-* [DIY Pick and Place](https://hackaday.io/project/9319-diy-pick-and-place) for frame and X/Y.
-* [ICEpick Direct Drive Head](https://github.com/BETZtechnik/ICEpick--Direct-drive-pick-and-place-head/wiki) for the head.
-* [Quick Change Juki Nozzle Holders](http://www.betztechnik.ca/store/p32/Quick_change_Juki_nozzle_holders-_NEMA_8_5mm_OD_hollow_shaft-_STOCK.html) for nozzle holders and nozzles.
-* [Smoothieboard](http://smoothieware.org/getting-smoothieboard) for motion control. The [[Motion Controllers]] page also has additional information about this important component.
-* [ELP Model USB100W03M, 720p USB Cameras](http://www.elpcctv.com/hd-720p-usb-cameras-c-85_87.html) which can be purchased on Amazon, AliExpress and eBay. Lenses are standard M12 mount and can be replaced to customize for your machine's geometry. See below for lens and positioning recommendations.
+* [DIY Pick and Place](https://hackaday.io/project/9319-diy-pick-and-place) 프레임 및 X/Y.
+* [ICEpick Direct Drive Head](https://github.com/BETZtechnik/ICEpick--Direct-drive-pick-and-place-head/wiki) 헤드용.
+* [Quick Change Juki Nozzle Holders](http://www.betztechnik.ca/store/p32/Quick_change_Juki_nozzle_holders-_NEMA_8_5mm_OD_hollow_shaft-_STOCK.html) 노즐 홀더 및 노즐용.
+* [Smoothieboard](http://smoothieware.org/getting-smoothieboard) 모션 컨트롤러용. [[모션 컨트롤러]] 페이지에 해당 핵심 부품에 대한 추가적인 정보가 있습니다.
+* [ELP Model USB100W03M, 720p USB Cameras](http://www.elpcctv.com/hd-720p-usb-cameras-c-85_87.html) 아마존, 알리익스프레스, 이베이에서 구매 가능. 렌즈는 표준 M12 마운트이며 기계 형상에 맞가 사용자 임의로 교체할 수 있습니다. 렌즈 및 위치 지정 권장 사항은 아래를 참조하십시오.
 * Yamaha CL Feeders (available on Aliexpress and [Robotdigg](https://www.robotdigg.com/product/829/CL82-or-CL84-Feeder-4-OpenPnP)) if you want auto feeders. Make sure to get a [mounting block](https://www.robotdigg.com/product/1190/Pick-and-place-machine-Feeder-mounting-block), too. 
 
 ## 어떤 유형의 PC가 필요합니까?
