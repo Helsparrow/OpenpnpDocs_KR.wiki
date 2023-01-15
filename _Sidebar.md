@@ -38,7 +38,7 @@ OpenPnP
     * [좌표계](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/User-Manual#coordinate-system)
     * [유저 인터페이스](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/User-Manual#the-user-interface)
     * [단축키 모음](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/User-Manual#keyboard-shortcuts)
-    * [작업 실행](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/User-Manual#your-first-job)
+    * [Job 실행](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/User-Manual#your-first-job)
     * [도움 요청](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/User-Manual#getting-help)
 * [비디오 튜토리얼](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Video-Tutorials)
 * Development Resources
