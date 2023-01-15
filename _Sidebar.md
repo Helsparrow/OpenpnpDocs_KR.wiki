@@ -4,7 +4,7 @@ OpenPnP
 -------
 
 * [[빠른 시작]]
-* [하드웨어 제작 FAQ](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Build-FAQ)
+* [하드웨어 제작 FAQ|제작 FAQ](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Build-FAQ)
     * [픽 앤 플레이스 머신 설계 비교](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Pick-and-Place-Design-Comparison)
     * [기계적 문제 해결](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Mechanical-Issues-(aka-Debugging))
 * [[설치 및 교정]]
