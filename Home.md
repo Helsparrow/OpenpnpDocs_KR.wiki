@@ -3,11 +3,11 @@
 ## 신규 사용자 정보
 * [[빠른 시작]]
 * [[하드웨어 제작 FAQ|제작 FAQ]]
-* [[Setup and Calibration]]
-* [[User Manual]]
-* [[Video Tutorials]]
+* [[설치 및 교정]]
+* [[사용자 메뉴얼]]
+* [[비디오 튜토리얼]]
 * [[FAQ]]
-* [[Getting Help]]
+* [[도움말 보기]]
 * [3rd party step by step guide from Opulo LumenPnP](https://docs.opulo.io/openpnp/)
 
 ## Going Further
