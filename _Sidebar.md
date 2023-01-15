@@ -8,7 +8,7 @@ OpenPnP
     * [Pick-and-Place Design Comparison](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Pick-and-Place-Design-Comparison)
     * [Mechanical Issues (aka Debugging)](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Mechanical-Issues-(aka-Debugging))
 * [[설치 및 교정]]
-    * [Before You Start](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Setup-and-Calibration_Before-You-Start)
+    * [시작하기 전에](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Setup-and-Calibration_Before-You-Start)
     * [Machine Setup](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Setup-and-Calibration_Machine-Setup)
     * [Driver Setup](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Setup-and-Calibration_Driver-Setup)
     * [[Machine Axes]]
