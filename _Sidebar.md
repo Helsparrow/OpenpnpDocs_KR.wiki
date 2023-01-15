@@ -4,7 +4,7 @@ OpenPnP
 -------
 
 * [[빠른 시작]]
-* [Hardware Build FAQ](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Build-FAQ)
+* [하드웨어 제작 FAQ](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Build-FAQ)
     * [Pick-and-Place Design Comparison](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Pick-and-Place-Design-Comparison)
     * [Mechanical Issues (aka Debugging)](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Mechanical-Issues-(aka-Debugging))
 * [[Setup and Calibration]]
