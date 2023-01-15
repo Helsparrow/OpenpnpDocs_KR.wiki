@@ -10,10 +10,10 @@
 * [[도움말 보기]]
 * [3rd party step by step guide from Opulo LumenPnP](https://docs.opulo.io/openpnp/)
 
-## Going Further
-* [[Scripting]]
-* [[Bottom Vision]]
-* [[CvPipeline]]
+## 심화 단계
+* [[스크립팅]]
+* [[하단 비전]]
+* [[CV 파이프라인]]
 
 ## Development Resources
 * [[Developers Guide]]
