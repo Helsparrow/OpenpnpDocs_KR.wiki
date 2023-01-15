@@ -1,6 +1,6 @@
 # OpenPnP 기술문서
 
-## 신규 사용자 제공
+## 신규 사용자 정보
 * [[Quick Start]]
 * [[Hardware Build FAQ|Build FAQ]]
 * [[Setup and Calibration]]
