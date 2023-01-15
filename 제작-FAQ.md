@@ -1,10 +1,10 @@
-This is a collection of frequently asked questions specific to designing, building, and assembling a machine. For questions more specific to the OpenPnP software or running the machine, see the main [[FAQ]].
+이것은 기계의 설계, 제작 및 조립과 관련된 자주 묻는 질문의 모음입니다. OpenPnP 소프트웨어 또는 기계 실행과 관련된 더 구체적인 질문은 주요 [[FAQ]]를 참조하십시오.
 
-## What Should I Build?
+## 무엇을 만들어야 하나요??
 
-See http://openpnp.org/hardware/ for a number of options. 
+[[http://openpnp.org/hardware/]]에서 다양한 옵션을 확인하세요. 
 
-The current recommendation for a build guideline is:
+제작 지침에 대한 현재 권장사항은 다음과 같습니다:
 
 * [DIY Pick and Place](https://hackaday.io/project/9319-diy-pick-and-place) for frame and X/Y.
 * [ICEpick Direct Drive Head](https://github.com/BETZtechnik/ICEpick--Direct-drive-pick-and-place-head/wiki) for the head.
