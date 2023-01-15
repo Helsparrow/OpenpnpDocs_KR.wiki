@@ -27,11 +27,11 @@ OpenPNP는 모든 방식의 컴퓨팅 하드웨어에 사용되어 왔습니다.
 * 상단 카메라: 8mm 렌즈, 보드에서 100mm 거리.
 * 하단 카메라: 3.2mm 또는 3.6mm 렌즈, 노즐 팁에서 30-40mm 거리.
 
-M12 lenses are cheap, so we recommend picking up a couple sizes to experiment with. 
+M12 렌즈는 가격이 저렴하기 때문에 실험을 위해 몇 가지 크기를 선택하는 것을 추천합니다.
 
-The [Ikosi Vision Pick and Place Lens Calculator](http://www.ikosivision.com/index.php/pick-and-place-lens-calculator/) can help you choose appropriate lens sizes for your machine setup, and has some great tips on choosing a lens.
+[Ikosi Vision Pick and Place Lens Calculator](http://www.ikosivision.com/index.php/pick-and-place-lens-calculator/)는 기계 설정에 적합한 렌즈 크기를 선택하는 데 도움을 줄 수 있으며 렌즈를 선택하는 데 유용한 팁을 제공합니다.
 
-The [Vision Doctor optics basics page](https://www.vision-doctor.com/en/optical-basics.html) and [lens calculators](https://www.vision-doctor.com/en/optical-calculations.html) can help with this decision.
+[Vision Doctor 광학 기본](https://www.vision-doctor.com/en/optical-basics.html) 페이지와 [렌즈 계산기](https://www.vision-doctor.com/en/optical-calculations.html)는 이 결정에 도움이 될 수 있습니다.
 
 ## Mounting Vacuum Hose to NEMA-8 Motors
 
