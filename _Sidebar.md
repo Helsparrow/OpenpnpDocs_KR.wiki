@@ -6,12 +6,12 @@ OpenPnP
 * [[빠른 시작]]
 * [하드웨어 제작 FAQ](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Build-FAQ)
     * [픽 앤 플레이스 머신 설계 비교](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Pick-and-Place-Design-Comparison)
-    * [기계적 이슈(디버깅)](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Mechanical-Issues-(aka-Debugging))
+    * [기계적 문제 해결](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Mechanical-Issues-(aka-Debugging))
 * [[설치 및 교정]]
     * [시작하기 전에](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Setup-and-Calibration_Before-You-Start)
-    * [Machine Setup](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Setup-and-Calibration_Machine-Setup)
-    * [Driver Setup](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Setup-and-Calibration_Driver-Setup)
-    * [[Machine Axes]]
+    * [기계 설치](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Setup-and-Calibration_Machine-Setup)
+    * [드라이버 설치](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Setup-and-Calibration_Driver-Setup)
+    * [[구동 축]]
     * [Top Camera Setup](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Setup-and-Calibration_Top-Camera-Setup)
     * [Steps Per Mm](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Setup-and-Calibration_Steps-Per-Mm)
     * [Nozzle Setup](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Setup-and-Calibration_Nozzle-Setup)
