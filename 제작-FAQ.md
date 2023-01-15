@@ -11,7 +11,7 @@
 * [Quick Change Juki Nozzle Holders](http://www.betztechnik.ca/store/p32/Quick_change_Juki_nozzle_holders-_NEMA_8_5mm_OD_hollow_shaft-_STOCK.html) 노즐 홀더 및 노즐용.
 * [Smoothieboard](http://smoothieware.org/getting-smoothieboard) 모션 컨트롤러용. [[모션 컨트롤러]] 페이지에 해당 핵심 부품에 대한 추가적인 정보가 있습니다.
 * [ELP Model USB100W03M, 720p USB Cameras](http://www.elpcctv.com/hd-720p-usb-cameras-c-85_87.html) Amazon, Aliexpress, Ebay에서 구매 가능. 렌즈는 표준 M12 마운트이며 기계 형상에 맞가 사용자 임의로 교체할 수 있습니다. 렌즈 및 위치 지정 권장 사항은 아래를 참조하십시오.
-* 야마하 CL 피더 (Aliexpress 와 [Robotdigg]에서 구매가능(https://www.robotdigg.com/product/829/CL82-or-CL84-Feeder-4-OpenPnP)) 오토 피더를 고려 하신다면 [장착 블록](https://www.robotdigg.com/product/1190/Pick-and-place-machine-Feeder-mounting-block)도 구하셔야 합니다. 
+* 야마하 CL 피더 (Aliexpress 와 [Robotdigg](https://www.robotdigg.com/product/829/CL82-or-CL84-Feeder-4-OpenPnP)에서 구매가능) 오토 피더를 고려 하신다면 [장착 블록](https://www.robotdigg.com/product/1190/Pick-and-place-machine-Feeder-mounting-block)도 구하셔야 합니다. 
 
 ## 어떤 유형의 PC가 필요합니까?
 
