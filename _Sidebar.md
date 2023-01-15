@@ -7,7 +7,7 @@ OpenPnP
 * [하드웨어 제작 FAQ](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Build-FAQ)
     * [Pick-and-Place Design Comparison](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Pick-and-Place-Design-Comparison)
     * [Mechanical Issues (aka Debugging)](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Mechanical-Issues-(aka-Debugging))
-* [[Setup and Calibration]]
+* [[설치 및 교정]]
     * [Before You Start](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Setup-and-Calibration_Before-You-Start)
     * [Machine Setup](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Setup-and-Calibration_Machine-Setup)
     * [Driver Setup](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Setup-and-Calibration_Driver-Setup)
@@ -27,20 +27,20 @@ OpenPnP
     * [[Computer Vision]]
     * [Issues and Solutions Wizard](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Issues-and-Solutions)
     * [Next Steps](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Setup-and-Calibration_Next-Steps)
-* [[GcodeDriver]]
+* [[G코드 드라이버]]
     * [Commands](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/GcodeDriver_Command-Reference)
     * [Regular Expressions](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/GcodeDriver#regular-expressions-receiving-responses)
     * [Axis Config](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/GcodeDriver_Axis-Mapping)
     * [Sub-Drivers](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/GcodeDriver#sub-drivers)
     * [Examples](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/GcodeDriver_Example-Configurations)
-* [[User Manual]]
+* [[사용자 메뉴얼]]
     * [Installation](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/User-Manual#installation)
     * [Coordinate System](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/User-Manual#coordinate-system)
     * [The User Interface](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/User-Manual#the-user-interface)
     * [Shortcuts & Keys](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/User-Manual#keyboard-shortcuts)
     * [Your First Job](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/User-Manual#your-first-job)
     * [Getting Help](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/User-Manual#getting-help)
-* [Video Tutorials](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Video-Tutorials)
+* [비디오 튜토리얼](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Video-Tutorials)
 * Development Resources
     * [Developer's Guide](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Developers-Guide)
     * [Your First Pull Request](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Your-First-Pull-Request)
