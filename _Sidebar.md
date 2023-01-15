@@ -12,7 +12,7 @@ OpenPnP
     * [기계 설치](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Setup-and-Calibration_Machine-Setup)
     * [드라이버 설치](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Setup-and-Calibration_Driver-Setup)
     * [[구동 축]]
-    * [Top Camera Setup](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Setup-and-Calibration_Top-Camera-Setup)
+    * [상단 카메라 셋업](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Setup-and-Calibration_Top-Camera-Setup)
     * [Steps Per Mm](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Setup-and-Calibration_Steps-Per-Mm)
     * [Nozzle Setup](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Setup-and-Calibration_Nozzle-Setup)
     * [Actuators](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Setup-and-Calibration_Actuators)
