@@ -7,7 +7,7 @@
 * [[사용자 메뉴얼]]
 * [[비디오 튜토리얼]]
 * [[FAQ]]
-* [[도움말 보기]]
+* [[도움 요청]]
 * [3rd party step by step guide from Opulo LumenPnP](https://docs.opulo.io/openpnp/)
 
 ## 심화 단계
