@@ -20,7 +20,7 @@ OpenPnP
     * [하단 카메라 설치](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/%EC%84%A4%EC%B9%98-%EB%B0%8F-%EA%B5%90%EC%A0%95_%ED%95%98%EB%8B%A8-%EC%B9%B4%EB%A9%94%EB%9D%BC-%EC%84%A4%EC%B9%98)
     * [파킹 위치](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/%EC%84%A4%EC%B9%98-%EB%B0%8F-%EA%B5%90%EC%A0%95_%ED%8C%8C%ED%82%B9-%EC%9C%84%EC%B9%98)
     * [버리기 위치](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/%EC%84%A4%EC%B9%98-%EB%B0%8F-%EA%B5%90%EC%A0%95_%EB%B2%84%EB%A6%AC%EA%B8%B0-%EC%9C%84%EC%B9%98)
-    * [피더](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Setup-and-Calibration_Feeders)
+    * [피더](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/%EC%84%A4%EC%B9%98-%EB%B0%8F-%EA%B5%90%EC%A0%95_%ED%94%BC%EB%8D%94)
     * [하단 비전](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Setup-and-Calibration_Bottom-Vision)
     * [진공 센싱](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Setup-and-Calibration_Vacuum-Sensing)
     * [카메라 조명](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Setup-and-Calibration_Camera-Lighting)
