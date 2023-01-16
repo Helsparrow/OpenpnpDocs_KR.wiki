@@ -11,4 +11,4 @@
 **handleAsCaptured**, 활성화 할 경우, 불러온 이미지를 자체 카메라에서 캡쳐 한것 처럼 처리합니다. 이미지 해상도와 가로 세로 비율이 조정되며, 이미지 정보가 포함된 경우 내 카메라 고유 Units per Pixel로 조정됩니다. 따라서 이미지에서 얻은 픽셀 좌표는 자체 카메라 캡처 이미지에서 얻은 것처럼 올바르게 해석됩니다. 변환된 영상은 파이프라인 캡처 이미지로도 등록됩니다.
 
 이미지는 필요에 따라 잘라내기/크기조절/검은 테두리 확장 될 수 있습니다. Units per Pixel 정보는 이미지 파일과 나란히 있어야 하는 `upp.txt` 파일에 제공됩니다. 'upp.txt'는 가로(X) 및 세로(Y) UPP 밀리미터 값을 공백으로 구분하여 포함합니다.
-This is the convention, as adopted in the [openpnp-test-images](https://github.com/openpnp/openpnp-test-images) repository for user test images.
+이는 사용자 테스트 이미지에 대한 [openpnp-test-images](https://github.com/openpnp/openpnp-test-images) 저장소에서 채택된 규칙입니다.
