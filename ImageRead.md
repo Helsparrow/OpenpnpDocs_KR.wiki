@@ -1,8 +1,8 @@
-## ImageRead Stage
+## ImageRead 스테이지
 
 ![image](https://user-images.githubusercontent.com/9963310/156917949-f338f79a-fbb9-4f62-bef8-828a4702abdd.png)
 
-Reads an image from a file, as given in the **file** property.
+이미지를 **file** 속성에서 지정된 대로 읽습니다.
 
 The **colorSpace** indicates how the color information should be handled in the pipeline.
 
