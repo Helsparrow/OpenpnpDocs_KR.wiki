@@ -16,7 +16,7 @@ OpenPnP
     * [mm당 step](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/%EC%84%A4%EC%B9%98-%EB%B0%8F-%EA%B5%90%EC%A0%95_mm%EB%8B%B9-step)
     * [노즐 설치](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/%EC%84%A4%EC%B9%98-%EB%B0%8F-%EA%B5%90%EC%A0%95_%EB%85%B8%EC%A6%90-%EC%84%A4%EC%B9%98)
     * [액츄에이터](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/%EC%84%A4%EC%B9%98-%EB%B0%8F-%EA%B5%90%EC%A0%95_%EC%95%A1%EC%B8%84%EC%97%90%EC%9D%B4%ED%84%B0)
-    * [진공 설치](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Setup-and-Calibration_Vacuum-Setup)
+    * [진공 설치](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/%EC%84%A4%EC%B9%98-%EB%B0%8F-%EA%B5%90%EC%A0%95_%EC%A7%84%EA%B3%B5-%EC%84%A4%EC%B9%98)
     * [하단 카메라 설치](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Setup-and-Calibration_Bottom-Camera-Setup)
     * [파킹 위치](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Setup-and-Calibration_Park-Location)
     * [버리기 위치](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Setup-and-Calibration_Discard-Location)
