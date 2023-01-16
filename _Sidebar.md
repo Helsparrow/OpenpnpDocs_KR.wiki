@@ -23,7 +23,7 @@ OpenPnP
     * [피더](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/%EC%84%A4%EC%B9%98-%EB%B0%8F-%EA%B5%90%EC%A0%95_%ED%94%BC%EB%8D%94)
     * [하단 비전](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/%EC%84%A4%EC%B9%98-%EB%B0%8F-%EA%B5%90%EC%A0%95_%ED%95%98%EB%8B%A8-%EB%B9%84%EC%A0%84)
     * [진공 센싱](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/%EC%84%A4%EC%B9%98-%EB%B0%8F-%EA%B5%90%EC%A0%95_%EC%A7%84%EA%B3%B5-%EC%84%BC%EC%8B%B1)
-    * [카메라 조명](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/%EC%84%A4%EC%B9%98-%EB%B0%8F-%EA%B5%90%EC%A0%95_%EC%B9%B4%EB%A9%94%EB%9D%BC-%EA%B5%90%EC%A0%95)
+    * [카메라 조명](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/%EC%84%A4%EC%B9%98-%EB%B0%8F-%EA%B5%90%EC%A0%95_%EC%B9%B4%EB%A9%94%EB%9D%BC-%EC%A1%B0%EB%AA%85)
     * [[컴퓨터 비전]]
     * [문제 및 해결 마법사](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/%EB%AC%B8%EC%A0%9C-%EB%B0%8F-%ED%95%B4%EA%B2%B0-%EB%A7%88%EB%B2%95%EC%82%AC)
     * [다음 단계](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/%EC%84%A4%EC%B9%98-%EB%B0%8F-%EA%B5%90%EC%A0%95_%EB%8B%A4%EC%9D%8C-%EB%8B%A8%EA%B3%84)
