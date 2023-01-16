@@ -26,7 +26,7 @@ OpenPnP
     * [카메라 조명](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Setup-and-Calibration_Camera-Lighting)
     * [[컴퓨터 비전]]
     * [문제 해결 마법사](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Issues-and-Solutions)
-    * [다음 단계](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Setup-and-Calibration_Next-Steps)
+    * [다음 단계](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/%EC%84%A4%EC%B9%98-%EB%B0%8F-%EA%B5%90%EC%A0%95_%EB%8B%A4%EC%9D%8C-%EB%8B%A8%EA%B3%84)
 * [[G코드 드라이버]]
     * [명령어](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/GcodeDriver_Command-Reference)
     * [정규 표현식](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/GcodeDriver#regular-expressions-receiving-responses)
