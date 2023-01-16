@@ -17,10 +17,3 @@
 * [[스크립팅]]
 * [[하단 비전]]
 * [[CV 파이프라인]]
-
-## Development Resources
-* [[Developers Guide]]
-* [[Your First Pull Request]]
-* [API Documentation](http://openpnp.org/api)
-* [Language Translations](https://github.com/openpnp/openpnp/blob/develop/TRANSLATIONS.md)
-* [[FAQ]]
