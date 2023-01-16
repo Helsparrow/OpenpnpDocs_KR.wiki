@@ -4,7 +4,7 @@
 
 이미지를 **file** 속성에서 지정된 대로 읽습니다.
 
-The **colorSpace** indicates how the color information should be handled in the pipeline.
+**colorSpace**는 파이프라인에서 색상 정보를 처리하는 방법을 나타냅니다.
 
 To facilitate testing with pre-captured images, which may come from other users/machines/cameras, the ImageRead stage can try to emulate a camera-captured image. 
 
