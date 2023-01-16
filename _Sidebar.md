@@ -8,7 +8,7 @@ OpenPnP
     * [픽 앤 플레이스 머신 설계 비교](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/%ED%94%BD-%EC%95%A4-%ED%94%8C%EB%A0%88%EC%9D%B4%EC%8A%A4-%EB%A8%B8%EC%8B%A0-%EC%84%A4%EA%B3%84-%EB%B9%84%EA%B5%90)
     * [기계적 문제 해결](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/%EA%B8%B0%EA%B3%84%EC%A0%81-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0)
 * [[설치 및 교정]]
-    * [시작하기 전에](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Setup-and-Calibration_Before-You-Start)
+    * [시작하기 전에](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/%EC%84%A4%EC%B9%98-%EB%B0%8F-%EA%B5%90%EC%A0%95_%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0-%EC%A0%84%EC%97%90)
     * [기계 설치](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Setup-and-Calibration_Machine-Setup)
     * [드라이버 설치](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Setup-and-Calibration_Driver-Setup)
     * [[구동 축]]
