@@ -42,4 +42,4 @@ OpenPnP
     * [도움 요청](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/User-Manual#getting-help)
 * [비디오 튜토리얼](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Video-Tutorials)
 * [FAQ](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/FAQ)
-* [Getting Help](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Getting-Help)
+* [도움 요청](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/%EB%8F%84%EC%9B%80-%EC%9A%94%EC%B2%AD)
