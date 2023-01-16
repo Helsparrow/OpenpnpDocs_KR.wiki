@@ -12,7 +12,7 @@ OpenPnP
     * [기계 설치](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/%EC%84%A4%EC%B9%98-%EB%B0%8F-%EA%B5%90%EC%A0%95_%EA%B8%B0%EA%B3%84-%EC%84%A4%EC%B9%98)
     * [드라이버 설치](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/%EC%84%A4%EC%B9%98-%EB%B0%8F-%EA%B5%90%EC%A0%95_%EB%93%9C%EB%9D%BC%EC%9D%B4%EB%B2%84-%EC%84%A4%EC%B9%98)
     * [[구동 축]]
-    * [상단 카메라 설치](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/%EC%84%A4%EC%B9%98-%EB%B0%8F-%EA%B5%90%EC%A0%95_%EC%83%81%EB%8B%A8-%EC%B9%B4%EB%A9%94%EB%9D%BC-%EC%85%8B%EC%97%85)
+    * [상단 카메라 설치](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/%EC%84%A4%EC%B9%98-%EB%B0%8F-%EA%B5%90%EC%A0%95_%EC%83%81%EB%8B%A8-%EC%B9%B4%EB%A9%94%EB%9D%BC-%EC%84%A4%EC%B9%98)
     * [mm당 step](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/%EC%84%A4%EC%B9%98-%EB%B0%8F-%EA%B5%90%EC%A0%95_mm%EB%8B%B9-step)
     * [노즐 설치](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/%EC%84%A4%EC%B9%98-%EB%B0%8F-%EA%B5%90%EC%A0%95_%EB%85%B8%EC%A6%90-%EC%84%A4%EC%B9%98)
     * [액츄에이터](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/%EC%84%A4%EC%B9%98-%EB%B0%8F-%EA%B5%90%EC%A0%95_%EC%95%A1%EC%B8%84%EC%97%90%EC%9D%B4%ED%84%B0)
