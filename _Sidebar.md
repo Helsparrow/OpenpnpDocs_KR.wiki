@@ -29,9 +29,9 @@ OpenPnP
     * [다음 단계](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/%EC%84%A4%EC%B9%98-%EB%B0%8F-%EA%B5%90%EC%A0%95_%EB%8B%A4%EC%9D%8C-%EB%8B%A8%EA%B3%84)
 * [[G코드 드라이버]]
     * [명령어 참조](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/G%EC%BD%94%EB%93%9C-%EB%93%9C%EB%9D%BC%EC%9D%B4%EB%B2%84_%EB%AA%85%EB%A0%B9%EC%96%B4-%EC%B0%B8%EC%A1%B0)
-    * [정규 표현식](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/GcodeDriver#regular-expressions-receiving-responses)
-    * [구동 축 설정](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/GcodeDriver_Axis-Mapping)
-    * [서브 드라이버](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/GcodeDriver#sub-drivers)
+    * [정규 표현식](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/G%EC%BD%94%EB%93%9C-%EB%93%9C%EB%9D%BC%EC%9D%B4%EB%B2%84#regular-expressions-receiving-responses)
+    * [구동 축 설정](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/G%EC%BD%94%EB%93%9C-%EB%93%9C%EB%9D%BC%EC%9D%B4%EB%B2%84_%EA%B5%AC%EB%8F%99%EC%B6%95-%EB%A7%A4%ED%95%91)
+    * [서브 드라이버](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/G%EC%BD%94%EB%93%9C-%EB%93%9C%EB%9D%BC%EC%9D%B4%EB%B2%84#sub-drivers)
     * [예제](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/GcodeDriver_Example-Configurations)
 * [[사용자 메뉴얼]]
     * [설치](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/User-Manual#installation)
@@ -41,10 +41,5 @@ OpenPnP
     * [Job 실행](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/User-Manual#your-first-job)
     * [도움 요청](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/User-Manual#getting-help)
 * [비디오 튜토리얼](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Video-Tutorials)
-* Development Resources
-    * [Developer's Guide](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Developers-Guide)
-    * [Your First Pull Request](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Your-First-Pull-Request)
-    * [API Documentation](http://openpnp.org/api)
-    * [Language Translations](https://github.com/openpnp/openpnp/blob/test/TRANSLATIONS.md)
 * [FAQ](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/FAQ)
 * [Getting Help](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Getting-Help)
