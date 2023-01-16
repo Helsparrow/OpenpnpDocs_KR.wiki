@@ -21,7 +21,7 @@ OpenPnP
     * [파킹 위치](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/%EC%84%A4%EC%B9%98-%EB%B0%8F-%EA%B5%90%EC%A0%95_%ED%8C%8C%ED%82%B9-%EC%9C%84%EC%B9%98)
     * [버리기 위치](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/%EC%84%A4%EC%B9%98-%EB%B0%8F-%EA%B5%90%EC%A0%95_%EB%B2%84%EB%A6%AC%EA%B8%B0-%EC%9C%84%EC%B9%98)
     * [피더](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/%EC%84%A4%EC%B9%98-%EB%B0%8F-%EA%B5%90%EC%A0%95_%ED%94%BC%EB%8D%94)
-    * [하단 비전](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Setup-and-Calibration_Bottom-Vision)
+    * [하단 비전](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/%EC%84%A4%EC%B9%98-%EB%B0%8F-%EA%B5%90%EC%A0%95_%ED%95%98%EB%8B%A8-%EB%B9%84%EC%A0%84)
     * [진공 센싱](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Setup-and-Calibration_Vacuum-Sensing)
     * [카메라 조명](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/Setup-and-Calibration_Camera-Lighting)
     * [[컴퓨터 비전]]
