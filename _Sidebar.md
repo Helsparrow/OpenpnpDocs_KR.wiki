@@ -25,7 +25,7 @@ OpenPnP
     * [진공 센싱](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/%EC%84%A4%EC%B9%98-%EB%B0%8F-%EA%B5%90%EC%A0%95_%EC%A7%84%EA%B3%B5-%EC%84%BC%EC%8B%B1)
     * [카메라 조명](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/%EC%84%A4%EC%B9%98-%EB%B0%8F-%EA%B5%90%EC%A0%95_%EC%B9%B4%EB%A9%94%EB%9D%BC-%EC%A1%B0%EB%AA%85)
     * [[컴퓨터 비전]]
-    * [문제 및 솔루션 마법사](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/%EB%AC%B8%EC%A0%9C-%EB%B0%8F-%ED%95%B4%EA%B2%B0-%EB%A7%88%EB%B2%95%EC%82%AC)
+    * [문제 및 솔루션 마법사](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/%EB%AC%B8%EC%A0%9C-%EB%B0%8F-%EC%86%94%EB%A3%A8%EC%85%98-%EB%A7%88%EB%B2%95%EC%82%AC)
     * [다음 단계](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/%EC%84%A4%EC%B9%98-%EB%B0%8F-%EA%B5%90%EC%A0%95_%EB%8B%A4%EC%9D%8C-%EB%8B%A8%EA%B3%84)
 * [[GcodeDriver]]
     * [명령어 참조](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/G%EC%BD%94%EB%93%9C-%EB%93%9C%EB%9D%BC%EC%9D%B4%EB%B2%84_%EB%AA%85%EB%A0%B9%EC%96%B4-%EC%B0%B8%EC%A1%B0)
