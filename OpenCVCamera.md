@@ -1,13 +1,13 @@
 # OpenCVCamera
 
-Supports most USB cameras.
+대부분의 USB 카메라를 지원합니다.
 
-- Pro: Low latency and high framerates.
-- Con: "USB Device Index" prone to changing if you're not careful about how the cameras are disconnected and connected.
+- 장점: 짧은 대기 시간과 높은 프레임 속도.
+- 단점: 카메라의 분리 및 연결 방법에 주의하지 않으면 "USB 장치 인덱스"이 변경되기 쉽습니다.
 
-## Configuration
+## 환경설정
 
-Under the "Camera Specific" tab, "General" section:
-- "USB Device Index" - Each camera connected to your computer will have a unique device index starting at index 0. The order you connect these in will determine their index, so be aware of this when disconnecting/reconnecting cameras (including USB hubs that they're connected to). You must do so in the same order, or you will have to change their "USB Device Index".
-- "FPS" - Rate at which to grab a new frame from the camera and do any transformations such as applying lens calibration. Set this to the lowest acceptable refresh rate, as excessively high rates will just waste CPU processing time for no reason.
-- "Preferred Width" and "Preferred Height" - Size of the frame to request. Set to 0 to use the default resolution for your camera.
+"Camera Specific" 탭의, "General" 섹션:
+- "USB 장치 인덱스" - 컴퓨터에 연결된 각 카메라에는 인덱스 0에서 시작하는 고유한 장치 인덱스가 있습니다. 이들을 연결하는 순서에 따라 인덱스가 결정되므로 카메라(연결된 USB 허브 포함)를 분리/재연결할 때 이 점에 유의하십시오. 동일한 순서로 작업을 수행해야 합니다. 그렇지 않으면 "USB 장치 인덱스"를 변경해야 합니다.
+- "FPS" - 카메라에서 새 프레임을 가져오고 렌즈 보정 적용과 같은 변환을 수행하는 속도입니다. 허용 가능한 가장 낮은 새로 고침 빈도로 설정하십시오. 너무 높은 빈도는 아무 이유 없이 CPU 처리 시간을 낭비할 뿐입니다.
+- "Preferred Width" and "Preferred Height" - 요청할 프레임의 크기입니다. 카메라의 기본 해상도를 사용하려면 0으로 설정하십시오.
