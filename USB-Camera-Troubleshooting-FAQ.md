@@ -1,6 +1,9 @@
 # USB Camera Troubleshooting FAQ 
 
-If you are having trouble using multiple USB cameras with OpenPnP, make sure that you are using the [[OpenPnpCaptureCamera]] driver, and not OpenCvCamera. OpenPnpCaptureCamera may in some instances overcome the issues described below. For more information about correctly configuring the driver for multiple cameras, visit the [[OpenPnpCaptureCamera page|OpenPnpCaptureCamera]]. If you must use OpenCvCamera, continue reading for more information about why you might run into issues.
+OpenPnP에서 여러 USB 카메라를 사용하는 데 문제가 있는 경우 OpenCvCamera가 아닌 [[OpenPnpCaptureCamera]] 드라이버를 사용하고 있는지 확인하십시오.
+OpenPnpCaptureCamera는 경우에 따라 아래에 설명된 문제를 극복할 수 있습니다.
+여러 카메라용 드라이버를 올바르게 구성하는 방법에 대한 자세한 내용은 [[OpenPnpCaptureCamera 페이지|OpenPnpCaptureCamera]]를 참조하세요.
+OpenCvCamera를 사용해야 하는 경우 문제가 발생할 수 있는 이유에 대한 자세한 내용을 계속 읽으십시오.
 
 ## I just want it to work!
 Put each camera on it's own USB host controller. This normally means that each camera needs it's own dedicated USB port but even that doesn't always solve the problem. If you look in your computer's USB device tree and all of your ports go back to one USB host controller you might be able to add an extra PCIe USB card, otherwise you will need a different computer. 
