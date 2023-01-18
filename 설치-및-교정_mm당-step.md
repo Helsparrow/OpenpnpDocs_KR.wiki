@@ -1,5 +1,7 @@
-## Mechanical Machine Adjustments
+## 기계적인 머신 조정
 
+이제 머신을 움직일 수 있고 카메라가 있으므로 머신이 기계적으로 조정되거나 벨트가 적절하게 장력이 걸리는 등을 확인하는 가장 좋은 시기입니다.
+곧 기계를 보정하고 기계에서 모든 종류의 측정값을 캡처하게 되므로 나중에 기준 프레임이 변경되지 않는 것이 중요합니다. [[기계 제곱 가이드]]도 살펴보세요.
 Now that you can move the machine around and you have a camera it is the best moment to make sure your machine is mechanically adjusted, belts properly tensioned, etc. You will soon calibrate the machine and capture all sorts of measurements from it, so it is important that the frame of reference will not change afterwards. Also have a look at the [[Machine Squaring Guide]].
 
 ## Steps Per Mm
