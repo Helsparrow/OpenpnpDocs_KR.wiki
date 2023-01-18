@@ -1,24 +1,23 @@
 ## 기계적인 머신 조정
 
 이제 머신을 움직일 수 있고 카메라가 있으므로 머신이 기계적으로 조정되거나 벨트가 적절하게 장력이 걸리는 등을 확인하는 가장 좋은 시기입니다.
-곧 기계를 보정하고 기계에서 모든 종류의 측정값을 캡처하게 되므로 나중에 기준 프레임이 변경되지 않는 것이 중요합니다. [[기계 제곱 가이드]]도 살펴보세요.
-Now that you can move the machine around and you have a camera it is the best moment to make sure your machine is mechanically adjusted, belts properly tensioned, etc. You will soon calibrate the machine and capture all sorts of measurements from it, so it is important that the frame of reference will not change afterwards. Also have a look at the [[Machine Squaring Guide]].
+곧 기계를 보정하고 기계에서 모든 종류의 측정값을 캡처하게 되므로 나중에 기준 프레임이 변경되지 않는 것이 중요합니다. [Machine Squaring Guide](https://github.com/openpnp/openpnp/wiki/Machine-Squaring-Guide)도 살펴보세요.
 
-## Steps Per Mm
+## mm당 스텝수
 
-Once the mechanical side is finalized, it's a good time to check that your controller is moving the right amount when you tell it to. This is often part of your "steps per mm" configuration in most controllers. The way that you set this will be dependent on your controller, and you should check the instructions for the controller for more information. This setting is usually not configured from within OpenPnP, but it is possible to set this value for some controllers (for example, using an M92 command with the GcodeDriver as part of the homing command process).
+머신의 기구부가 확정되면 컨트롤러에 명령을 내릴 때 컨트롤러가 올바른 양만큼 움직이고 있는지 확인하는 것이 좋습니다. 이것은 대체로, 대부분의 컨트롤러에서 "mm당 step" 환경설정의 일부분입니다. 설정하는 방법은 컨트롤러에 따라 다르며 자세한 내용은 컨트롤러 지침을 확인해야 합니다. 이 설정은 일반적으로 OpenPnP 내에서 구성되지 않지만 일부 컨트롤러에 대해 이 값을 설정할 수 있습니다(예: 호밍 명령어 프로세스의 일부로 GcodeDriver와 함께 M92 명령 사용).
 
-## Testing Steps Per Mm
+## mm당 스텝수 테스트
 
-To test that your steps per mm settings are correct:
+mm당 단계 설정이 올바른지 테스트하려면:
 
-1. Place a [ruler](http://amzn.to/2642K3R) on the bed of the machine, along the X axis, so that it is visible to the camera. The ruler should be at least 100mm in length. The closer it is to the length of your axes the better your accuracy will be.
-2. Jog the camera so that it is focused on the edge of the ruler.
-3. Jog the camera back and forth along the length of the ruler and adjust the ruler on the bed until the camera crosshair tracks the edge perfectly.
-4. Align the camera crosshair with one of the millimeter lines on the left of the ruler.
-5. Jog 100mm to the right.
-6. Check if the crosshairs now line up with the millimeter marking 100mm from where you started. If they do not, you will need to adjust your steps per mm setting. If the crosshairs went past 100mm then your steps per mm setting is too high. If they did not get all the way to the 100mm marking then the setting is too low.
-7. When your X axis is adjusted correctly, perform the same test with the Y axis by turning the ruler 90 degrees.
+1. [눈금자](http://amzn.to/2642K3R)를 X축을 따라 기계의 베드에 놓고 카메라에 보이도록 합니다. 자의 길이는 최소 100mm 이상이어야 합니다. 축 길이에 가까울수록 정확도가 높아집니다.
+2. 눈금자의 가장자리에 초점이 맞춰지도록 카메라를 조그합니다.
+3. 눈금자의 길이를 따라 카메라를 앞뒤로 움직이고 카메라 십자선이 가장자리를 완벽하게 추적할 때까지 침대에서 눈금자를 조정합니다.
+4. 눈금자 왼쪽에 있는 밀리미터 선 중 하나에 카메라 십자선을 맞춥니다.
+5. 오른쪽으로 100mm 조그합니다.
+6. 이제 십자선이 시작 위치에서 100mm를 표시하는 밀리미터와 정렬되는지 확인합니다. 그렇지 않은 경우 mm당 스텝을 조정해야 합니다. 십자선이 100mm를 넘으면 mm당 스텝 설정이 너무 높은 것입니다. 100mm 표시까지 도달하지 못했다면 설정이 너무 낮은 것입니다.
+7. X축이 올바르게 조정되면 자를 90도 돌려 Y축에 대해 동일한 테스트를 수행합니다.
 
 
 ***
