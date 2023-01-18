@@ -1,8 +1,8 @@
-ImageCamera is a virtual camera that renders it's frames from a static image, rather than from a video stream. It is used in the demo configuration that comes with OpenPnP.
+ImageCamera는 비디오 스트림이 아닌 정적 이미지에서 프레임을 렌더링하는 가상 카메라입니다. OpenPnP와 함께 제공되는 데모 구성에 사용됩니다.
 
-You can change the image that is displayed by following these steps:
+다음 단계에 따라 표시되는 이미지를 변경할 수 있습니다:
 
-1. Export an image of the board from your PCB CAD. .png is best, but most formats will work. Export at high resolution - I think I used 600 DPI.
-2. In OpenPnP, go to Machine Settings -> Heads -> Cameras -> ImageCamera -> Device Settings and click Browse to locate the image you exported.
-3. Go to Machine Settings -> Heads -> Cameras -> ImageCamera -> General Configuration and update the Units per Pixel X and Y to the DPI of the image you exported using this formula: XY = 1 / DPI * 25.4.
-4. Restart OpenPnP.
+1. PCB CAD에서 보드 이미지를 내보냅니다. .png가 가장 좋지만 대부분의 확장자에서 작동합니다. 고해상도로 export 하세요 - 600 DPI를 사용 했던것 같습니다.
+2. OpenPnP에서 Machine Settings -> Heads -> Cameras -> ImageCamera -> Device Settings로 이동하고 Browse를 클릭하여 내보낸 이미지를 찾습니다.
+3. Machine Settings -> Heads -> Cameras -> ImageCamera -> General Configuration으로 이동하고 다음 공식을 사용하여 Pixel X 및 Y당 단위를 내보낸 이미지의 DPI로 업데이트합니다. XY = 1 / DPI * 25.4.
+4. OpenPnP를 재시작하세요.
