@@ -4,20 +4,21 @@ MaskHsv는 하단 비전에서 배경 "녹색" 노즐 팁을 제거하는 데 �
 
 ___
 
-TODO: describe the basic operation and properties. The following just documents the **new** properties.
+TODO: 기본 동작 및 특징을 설명합니다. 다음은 **새로운** 속성을 문서화한 것입니다.
 
 ___
 
-Because of the probabilistic nature of some stages, like the [[DetectRectlinearSymmetry]] stage, we need to generate a "natural" image. However, background removal using MaskHsv is usually "hard", i.e. it sets all the pixels to deep black, which then makes these different from the rest of the not-so-black background. Furthermore, the Mask is also hard on the edges, i.e. it either masks a pixel, or not. Amplified by some properties of typical MJPEG color encoding, and compression, this may result in a jagged image and block artifacts: 
+일부 스테이지의 확률적 특성 때문에, [[DetectRectlinearSymmetry]] 스테이지와 같이 "자연스러운" 이미지를 생성할 필요가 있습니다. 그러나 MaskHsv를 사용한 배경 제거는 일반적으로 "hard"(고 대비, 뚜렷한 명암 대조)입니다. 즉, 모든 픽셀을 진한 검은색으로 칠한 다음 나머지 검정색이 아닌 배경과 다르게 만듭니다. 또한 마스크는 가장자리도 hard합니다. 즉, 픽셀을 마스킹하거나 그대로 두거나의 택일입니다. 일반적인 MJPEG 색상 인코딩 및 압축의 일부 속성에 의해 증폭되어 들쭉날쭉한 이미지와 블록 아티팩트가 발생할 수 있습니다.
 
 ![Hard Mask](https://user-images.githubusercontent.com/9963310/156914994-06566148-20cf-4dd0-9b94-e37652c24000.png)
 
-To address this, the MaskHsv stage has therefore been extended with two new properties:
+이 문제를 처리하기 위해 MaskHsv 스테이지는 두 가지 새로운 특성을 확장되었습니다.
 
-**softEdge** adds a soft edge around the boundaries of the HSV model mask. Pixels can now be somewhere in between being masked and not. This naturally maps to focal blur and other effects where the key color to be masked is mixed with others. 
+**softEdge**는 HSV 모델 마스크의 경계 주위에 부드러운 경계선을 추가합니다. 픽셀은 이제 마스킹되는 것과 그렇지 않은 것 사이의 어딘가에 있을 수 있습니다.
+이는 마스크할 키 색상이 다른 색상과 혼합되는 초점 흐림 및 기타 효과에 자연스럽게 매핑됩니다.
    
 ![hsv-soft-edge](https://user-images.githubusercontent.com/9963310/156918804-ce4bbba9-a44a-45ac-8e28-7ca69a6fea79.gif)
 
-**softFactor** determines, how strongly the mask should be applied. At 1.0 fully masked pixels will become all black (default). At 0.5, only half the brightness is taken out. 
+**softFactor**는 마스크를 얼마나 강하게 적용해야 하는지 결정합니다. 1.0에서 완전히 마스크된 픽셀은 모두 검은색이 됩니다(기본값). 0.5에서는 밝기의 절반만 제거합니다.
 
 ![Soft Mask](https://user-images.githubusercontent.com/9963310/156915321-eaf0ee82-7604-477e-a9b0-c2c961dad104.png)
