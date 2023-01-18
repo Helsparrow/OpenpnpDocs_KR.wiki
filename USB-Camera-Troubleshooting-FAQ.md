@@ -5,26 +5,26 @@ OpenPnpCaptureCamera는 경우에 따라 아래에 설명된 문제를 극복할
 여러 카메라용 드라이버를 올바르게 구성하는 방법에 대한 자세한 내용은 [[OpenPnpCaptureCamera 페이지|OpenPnpCaptureCamera]]를 참조하세요.
 OpenCvCamera를 사용해야 하는 경우 문제가 발생할 수 있는 이유에 대한 자세한 내용을 계속 읽으십시오.
 
-## I just want it to work!
-Put each camera on it's own USB host controller. This normally means that each camera needs it's own dedicated USB port but even that doesn't always solve the problem. If you look in your computer's USB device tree and all of your ports go back to one USB host controller you might be able to add an extra PCIe USB card, otherwise you will need a different computer. 
+## 그냥 좀 돼라!
+각 카메라를 자체 USB 호스트 컨트롤러에 넣습니다. 이것은 일반적으로 각 카메라에 전용 USB 포트가 필요하다는 것을 의미하지만 그렇다고 해서 항상 문제가 해결되는 것은 아닙니다. 컴퓨터의 USB 장치 트리를 보고 모든 포트가 하나의 USB 호스트 컨트롤러로 돌아가는 경우 추가 PCIe USB 카드를 추가할 수 있습니다. 그렇지 않으면 다른 컴퓨터가 필요합니다. 
 
-## What about USB hubs?
-Think of a USB bus like a hose connected to the faucet. You can only get as much water out as will flow through the faucet. Even if you hook a bunch of splitters to the end of the hose you aren't getting any more water. The faucet is the host controller. The hub is the splitter. 
+## USB 허브는 어떻습니까?
+수도꼭지에 연결된 호스와 같은 USB 버스를 생각하십시오. 수도꼭지를 통해 흐르는 만큼만 물을 빼낼 수 있습니다. 호스 끝에 스플리터 여러 개를 걸어도 더 이상 물이 나오지 않습니다. 수도꼭지는 호스트 컨트롤러입니다. 허브는 스플리터입니다.
 
-Most systems will be able to use a hub to run one camera and some other low bandwidth devices. For instance, running a Smoothieboard + one camera on a hub is known to work if you hook your second camera directly to the computer on another USB port.
+대부분의 시스템은 허브를 사용하여 하나의 카메라와 일부 다른 낮은 대역폭 장치를 실행할 수 있습니다.
+예를 들어 스무디보드 + 허브에서 카메라 1대를 실행하는 것은 두 번째 카메라를 다른 USB 포트의 컴퓨터에 직접 연결하면 작동하는 것으로 알려져 있습니다.
 
-## What's the problem in technical terms?
-Some USB cameras default to uncompressed YUV video mode, which is very high bandwidth. When the camera enumerates on the USB bus it tells the bus it needs something like 90% of the bandwidth, leaving no bandwidth for other cameras or devices. When you try to connect a second camera it will fail to enumerate or it will enumerate but then when you try to open it it will fail. This usually results in a black image.
+## 기술적으로 무엇이 문제입니까?
+일부 USB 카메라는 대역폭이 매우 높은 비압축 YUV 비디오 모드로 기본 설정됩니다. 카메라가 USB 버스에서 열거할 때 버스에 대역폭의 90% 정도가 필요하다고 알려주므로 다른 카메라나 장치에 대한 대역폭은 남지 않습니다. 두 번째 카메라를 연결하려고 하면 열거에 실패하거나 열거하지만 열려고 하면 실패합니다. 이로 인해 일반적으로 검은색 이미지가 나타납니다.
 
 ## What about USB 3?
-If you have USB 3 specific cameras these should work. USB 2 cameras on a USB 3 port, or a USB 3 hub, will not help. USB 2 devices on a USB 3 bus share a USB 2 bus over the USB 3 cable, so they have the same limitation.
+USB 3 특정 카메라가 있는 경우 작동합니다. USB 3 포트 또는 USB 3 허브에 USB 2 카메라는 도움이 되지 않습니다. USB 3 버스의 USB 2 장치는 USB 3 케이블을 통해 USB 2 버스를 공유하므로 동일한 제한이 있습니다.
 
-## Why is it a software limitation?
-Most cameras on the market also support MJPEG compressed video. This is **much** lower bandwidth and you can have 2 or more cameras on a port. Unfortunately, OpenCV does not have a way to tell the camera to switch to MJPEG mode so it is stuck at YUV. By using the [[OpenPnpCaptureCamera]] instead you can get around this issue.
+## 소프트웨어 제한 사항인 이유?
+시장에 나와 있는 대부분의 카메라는 MJPEG 압축 비디오도 지원합니다. 이것은 **훨씬** 낮은 대역폭이며 포트에 2개 이상의 카메라를 가질 수 있습니다. 안타깝게도 OpenCV는 카메라에 MJPEG 모드로 전환하라고 지시할 방법이 없으므로 YUV에 고정됩니다. 대신 [[OpenPnpCaptureCamera]]를 사용하면 이 문제를 해결할 수 있습니다.
 
-## Why does MJPEG still not help for some cameras?
+## MJPEG이 여전히 일부 카메라에 도움이 되지 않는 이유는 무엇입니까?
+일부 카메라의 경우 MJPEG도 도움이 되지 않습니다. 그들은 여전히 너무 많은 대역폭을 사용합니다. [권장되는 ELP 720p 카메라](https://github.com/openpnp/openpnp/wiki/Build-FAQ#what-should-i-build)와 반대되는 ELP Full HD 카메라가 대표적인 예입니다. FullHD 모델은 동일한 30fps에서 두 배의 해상도(픽셀 수)를 제공하거나 동일한 720p 해상도에서 두 배의 fps(60fps)를 제공합니다. 두 배의 대역폭이 요구되는것이 타당합니다. 
 
-For some cameras even MJPEG does not help. They simply still use too much bandwidth. A typical example is the ELP Full HD camera, as opposed to the [recommended ELP 720p camera](https://github.com/openpnp/openpnp/wiki/Build-FAQ#what-should-i-build). The FullHD model provides double the resolution (number of pixels) at the same 30fps or double the fps (60fps) at the same 720p resolution. It is logical that you need double the bandwidth. 
-
-## What are some other options?
-ONVIF IP cameras have none of these limitations. If you use these you should be able to use as many as your network will support. **Note: Links to some good ONVIF cameras here would be appreciated.**
+## 다른 해결법이 있겠습니까?
+ONVIF IP 카메라에는 이러한 제한이 없습니다. 이런 것을 사용하는 경우 네트워크에서 지원하는 만큼 사용할 수 있으실겁니다. **참고: 여기에 좋은 ONVIF 카메라에 대한 링크 남겨 주시면 감사하겠습니다.**
