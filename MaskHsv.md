@@ -1,6 +1,6 @@
 ## Soft MaskHsv
 
-MaskHsv is prominently used for removing the background "green" nozzle tip in bottom vision, see the [[Nozzle Tip Background Calibration]].
+MaskHsv는 하단 비전에서 배경 "녹색" 노즐 팁을 제거하는 데 눈에 띄게 사용됩니다. [[노즐 팁 배경 보정]]을 참조하십시오.
 
 ___
 
