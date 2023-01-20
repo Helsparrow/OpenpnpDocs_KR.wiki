@@ -1,8 +1,8 @@
 ## Fiducial에 대해
 
-Fiducial (또는  fiduciary mark) are small identifiers designers place on PCBs specifically to help pick and place machines and other processes to visually align the board to a known reference point. A typical PCB that is designed for manufacture will have at least 3 fiducials and may have many more.
+Fiducial (또는 fiduciary mark)은 설계자가 특별히 PCB에 배치하는 작은 식별자로, PnP 머신 및 기타 프로세스들이 알려진 기준점에 보드를 시각적으로 정렬하도록 도와줍니다. 대량 생산을 목적으로 설계된 일반적인 PCB에는 최소 3개의 기준점이 있으며 더 많을 수도 있습니다.
 
-Fiducials are typically created by leaving a blank spot of copper on the PCB surrounded by a bare area called a keepout. This creates a bright, shiny mark on the PCB that is easy for computer vision algorithms to identify. The most common mark is a 1mm circle surrounded by a 2mm keepout.
+Fiducial은 일반적으로 PCB에 blank spot이라고 하는 빈 영역으로 둘러싸인 빈 동판 지점을 남겨 두는 것으로 생성됩니다. 이렇게 하면 컴퓨터 비전 알고리즘이 쉽게 식별할 수 있는 밝고 반짝이는 표시가 PCB에 생성됩니다. 가장 일반적인 표시는 2mm keepout으로 둘러싸인 1mm 원입니다.
 
 ## Fiducials in OpenPnP
 
