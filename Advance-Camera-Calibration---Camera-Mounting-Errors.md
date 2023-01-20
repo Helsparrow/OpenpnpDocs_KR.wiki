@@ -1,7 +1,9 @@
 # Camera Mounting Errors
-Ideally, cameras are mounted such that their image axes are aligned parallel with the machine X-Y axes and their optical axes are parallel with the machine Z axis.  That is, the cameras are expected to be mounted so that their images are perfectly "square" with the machine's X-Y axes and that they look perfectly straight up or down (no tilt). In practice however, it may be quite difficult to mount a camera that achieves that ideal. Even if the camera case/PCB is mounted exactly aligned with the machine's axes, there is no guarantee the camera's internal mounting of the image sensor and lens system are so aligned. 
+이상적으로는 이미지 축이 기계 X-Y 축과 평행하게 정렬되고 광학축이 기계 Z 축과 평행하도록 카메라가 장착됩니다. 즉, 카메라는 이미지가 기계의 X-Y 축과 완벽하게 "정사각형"을 이루고 위 또는 아래로 완벽히 일직선으로 보이도록(기울지 않음) 장착되어야 합니다. 그러나 실제로는 이렇게 이상적으로 카메라를 장착하는것은 상당히 어려울 수 있습니다. 카메라 케이스/PCB가 기계의 축과 정확히 정렬되어 장착되더라도 이미지 센서의 카메라 내부 장착과 렌즈 시스템이 정렬된다는 보장은 없습니다.
 
-The consequences of uncorrected camera mounting errors are two-fold. First, and most obvious, is that if the image axes are not aligned with the machine's X-Y axes, there will be an error in the rotation of imaged objects.  The second is that if the optical axis of the camera is not perfectly vertical, there will be an apparent shift in the measured X and/or Y coordinate of the object that varies with the object's Z as shown in the animated figure below.
+수정되지 않은 카메라 장착 오류로 인한 두 가지 결과가 있습니다.
+첫째, 가장 분명한 것은 이미지 축이 기계의 X-Y 축과 정렬되지 않은 경우 이미지 객체의 회전에 오류가 발생한다는 것입니다. 
+두 번째는 카메라의 광축이 완벽하게 수직이 아닌 경우 아래 애니메이션 그림에 표시된 것처럼 물체의 Z에 따라 달라지는 물체의 측정된 X 및/또는 Y 좌표에 명백한 이동이 있다는 것입니다.
 
 ![CameraTiltGif](https://user-images.githubusercontent.com/50550971/134785947-5d909fe5-4702-4e00-b7ed-0309a10a11c9.gif)
  
