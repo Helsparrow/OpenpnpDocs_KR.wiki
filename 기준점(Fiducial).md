@@ -35,7 +35,7 @@ OpenPnP가 fiducial을 찾지 못하는 경우 다음을 시도하십시오:
 3. HASL 보드의 경우, 지우개로 fiducial을 거칠게 만들어 광택을 제거해 보십시오.
 4. fiducial이 예상 위치에서 특정 거리 내에 있는지 확인합니다. 현재 이 거리는 **5mm**로 하드코딩 되어있습니다. 이것은 fiducial로 인식되지만 실제로는 그렇지 않은 무언가가 카메라 화면에 포착 되는 것을 방지합니다.
 5. 기준점에 대해 **body** 너비와 길이를 설정하지 말고 0으로 둡니다. 패드 정의때만 필요한 매개변수입니다.
-6. 로그 수준을 DEBUG 또는 TRACE로 변경합니다. 자세한 내용은 https://github.com/openpnp/openpnp/wiki/FAQ#how-do-i-turn-on-debug-logging을 참조하십시오.
+6. 로그 수준을 DEBUG 또는 TRACE로 변경합니다. 자세한 내용은 https://github.com/openpnp/openpnp/wiki/FAQ#how-do-i-turn-on-debug-logging 을 참조하십시오.
 7. OpenPnP를 다시 시작하고 fidicual check를 다시 실행해 보십시오.
 8. fidicual check 실행 후 `.openpnp` [디렉토리](https://github.com/openpnp/openpnp/wiki/FAQ#where-are-configuration-and-log-files-located)에 'openpnp/org.openpnp.vision.pipeline.stages.ImageWriteDebug'라는 새 디렉토리가 있고 해당 디렉토리 아래에 이미지가 몇개 있습니다. 해당 이미지는 fiducial을 찾는 과정을 보여줍니다.
 
