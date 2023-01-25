@@ -4,31 +4,27 @@ Fiducial (또는 fiduciary mark)은 설계자가 특별히 PCB에 배치하는 �
 
 Fiducial은 일반적으로 PCB에 blank spot이라고 하는 빈 영역으로 둘러싸인 빈 동판 지점을 남겨 두는 것으로 생성됩니다. 이렇게 하면 컴퓨터 비전 알고리즘이 쉽게 식별할 수 있는 밝고 반짝이는 표시가 PCB에 생성됩니다. 가장 일반적인 표시는 2mm keepout으로 둘러싸인 1mm 원입니다.
 
-## Fiducials in OpenPnP
+## OpenPnP에서 Fiducial
 
-OpenPnP can use 2 or 3 fiducials to detect the position of a PCB on the bed of the machine. This allows for automated, accurate, board locating either during job setup or during job run.
+OpenPnP는 2개 또는 3개의 Fiducial을 사용하여 기계 베드에서 PCB의 위치를 감지할 수 있습니다. 이를 통해 작업 설정 중이나 작업 실행 중에 자동화되고 정확한 보드 위치를 찾을 수 있습니다. 2개의 Fiducial이 감지되면 OpenPnP는 PCB의 위치와 회전을 결정할 수 있습니다. 3개 이상이 감지되면 최상의 3개를 사용하여 PCB의 위치, 회전, 배율 및 절단을 결정합니다. 일반적으로 3개 이상을 사용하면 2개만 사용하는 것보다 더 나은 결과를 얻을 수 있습니다. OpenPnP의 Fiducial은 Fiducial의 모양을 지정하는 공간이 있는 패키지로 정의됩니다. 예를 들어, 1mm 원형 기준점은 단순히 100% 원형률을 가진 1x1mm 패드를 포함하는 풋프린트입니다.
 
-When 2 fiducials are detected OpenPnP can determine the position and rotation of the PCB. If 3 or more are detected, the best 3 will be used to determine the position, rotation, scale, and shear of the PCB. Using 3 or more will generally produce better results than just 2.
+## Fiducial 패키지 생성
 
-A fiducial in OpenPnP is defined by a package with a footprint that specifies what the fiducial looks like. For instance, a 1mm round fiducial is simply a footprint containing a 1x1mm pad with 100% roundness.
+이 프로세스는 사용하는 fiducial 유형별로 한 번만 수행하면 됩니다.
 
-## Creating a Fiducial Package
+1. 패키지 탭에서 기존 패키지를 선택하거나 신규 생성합니다.
+2. 창 오른쪽에 Footprint 탭이 표시되어야 합니다. 이것을 선택하면 Footprint 편집기가 표시됩니다.
+3. Body Width 및 Body Length를 0으로 설정하고 Units를 Fiducial 단위로 설정합니다.
+4. 추가 버튼을 ![](https://rawgit.com/openpnp/openpnp/develop/src/main/resources/icons/general-add.svg)을 클릭하여 새 패드를 추가합니다. Fiducial에는 일반적으로 하나의 패드만 있습니다.
+5. 패드의 이름을 원하는 대로 설정합니다. 나는 일반적으로 "1"을 사용합니다.
+6. Pad의 X 및 Y 위치를 0으로 설정하고 Width 및 Length를 Fiducial의 직경으로 설정합니다. Fidicual이 둥근 경우 Roundness를 100%로 설정합니다. 예를 들어, 1mm 원형 기준점은 X = 0, Y = 0, 너비 = 1, 길이 = 1, 진원도 = 100%로 정의됩니다.
+7. Parts 탭으로 이동하여 Fiducial을 나타내는 새 부품을 만듭니다. 이것은 보드의 Fiducial을 나타내기 위해 placements에 할당할 부품입니다. 패키지를 생성한 fiducial 패키지로 설정합니다.
 
-You only need to perform this process once per type of fiducial you use.
+## 기판에서 Fiducial 사용하기
 
-1. Create or select an existing Package from the Packages tab.
-2. On the right of the window you should see a Footprint tab. Select this and you will see the Footprint editor.
-3. Set the Body Width and Body Length to 0, and set the Units to the units of your Fiducial.
-4. Click the Add button ![](https://rawgit.com/openpnp/openpnp/develop/src/main/resources/icons/general-add.svg) to add a new Pad. A Fiducial will typically have just one pad.
-5. Set the name of the Pad to anything you like. I typically just use "1".
-6. Set the X and Y position of the Pad to 0, and set the Width and Length to the diameter of the Fiducial. If the Fidicual is round set the Roundness to 100%. For example, a 1mm round fiducial would be defined as X = 0, Y = 0, Width = 1, Length = 1, Roundness = 100%.
-7. Go to the Parts tab and create a new Part to represent your fiducial. This is the part you will assign to placements to represent fiducials on boards. Set it's package to the fiducial package you created.
+Fiducial 부품, 패키지 및 풋프린트를 정의했다면 사용할 준비가 된 것입니다. 해당 부품을 보드의 모든 placement에 할당하고 배치 유형을 Fiducial로 설정할 수 있습니다. 이것은 OpenPnP에게 필요한 fiducial 작업에 대해 이 placement를 고려하도록 지시합니다. 최소 두 개 이상의 fiducial을 placements상에 설정해야 합니다.
 
-## Using Fiducials in Boards
-
-Once you have defined your fiducial part, package and footprint you are ready to use it. You can assign that part to any placement in your board and set the placement type to Fiducial. This will tell OpenPnP to consider this placement for any fiducial operation it needs. You should set at least two placements as Fiducials.
-
-For additional information on using your fiducials, please watch this video tutorial showing how to use fiducials: https://www.youtube.com/watch?v=xvmdvTroZj8
+fiducial 사용에 대한 추가 정보는 fiducial 사용 방법을 보여주는 이 비디오 자습서를 시청하십시오: https://www.youtube.com/watch?v=xvmdvTroZj8
 
 ## Troubleshooting
 
