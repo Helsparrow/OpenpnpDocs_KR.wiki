@@ -28,15 +28,15 @@ fiducial 사용에 대한 추가 정보는 fiducial 사용 방법을 보여주�
 
 ## Troubleshooting
 
-If OpenPnP is not finding your fiducials, try the following:
+OpenPnP가 fiducial을 찾지 못하는 경우 다음을 시도하십시오:
 
-1. Make sure you have set the Units Per Pixel values for your camera. A quick way to test this is to right click the camera view, turn on the Ruler Reticle and see if it matches a ruler placed on the machine.
-2. Use solder wick to put a thin coating of solder on the fiducial. This will give it a matte finish that can more easily be seen by the machine vision, compared to the reflective finish that is sometimes present on pads straight from manufacture.
-3. On HASL boards, try roughing up the fiducial with an eraser to remove the gloss.
-4. Make sure that the fiducial is within a certain distance from where it is expected to be; by now this distance is hardcoded to **5 mm**. This prevents from locking to something in the camera view which is recognized as fiducial, but really isn't.
-5. Don't set a **body** width and length for fiducials, leave them 0.  You only need the pad definition.
-6. Change the log level to DEBUG or TRACE. See https://github.com/openpnp/openpnp/wiki/FAQ#how-do-i-turn-on-debug-logging for more information.
-7. Restart OpenPnP and try to run your fidicual check again.
+1. 카메라의 Units Per Pixel 값을 설정했는지 확인하십시오. 이를 테스트하는 빠른 방법은 카메라 보기를 마우스 오른쪽 버튼으로 클릭하고 Ruler Reticle을 켜고 기계에 배치된 눈금자와 일치하는지 확인하는 것입니다.
+2. 납 흡입 심지를 사용하여 fiducial에 땜납을 얇게 덮습니다. 이렇게 하면 제조 과정에서 바로 패드에 나타나는 반사 마감과 비교하여 머신 비전에서 더 쉽게 식별 가능한 무광택 마감이 제공됩니다.
+3. HASL 보드의 경우, 지우개로 fiducial을 거칠게 만들어 광택을 제거해 보십시오.
+4. fiducial이 예상 위치에서 특정 거리 내에 있는지 확인합니다. 현재 이 거리는 **5mm**로 하드코딩 되어있습니다. 이것은 fiducial로 인식되지만 실제로는 그렇지 않은 무언가가 카메라 화면에 포착 되는 것을 방지합니다.
+5. 기준점에 대해 **body** 너비와 길이를 설정하지 말고 0으로 둡니다. 패드 정의때만 필요한 매개변수입니다.
+6. 로그 수준을 DEBUG 또는 TRACE로 변경합니다. 자세한 내용은 https://github.com/openpnp/openpnp/wiki/FAQ#how-do-i-turn-on-debug-logging을 참조하십시오.
+7. OpenPnP를 다시 시작하고 fidicual check를 다시 실행해 보십시오.
 8. After you run it there will be a new directory in your `.openpnp` [directory](https://github.com/openpnp/openpnp/wiki/FAQ#where-are-configuration-and-log-files-located) called `openpnp/org.openpnp.vision.pipeline.stages.ImageWriteDebug` and under that directory will be some images. The images show the process of trying to find the fiducials.
 
   If you understand computer vision a bit, take a look at the images and see if you can find any problems. Common problems are lighting and template size related. If it doesn't help, please post your images to [the OpenPnP mailing list](http://groups.google.com/group/openpnp) and someone will try to help.
