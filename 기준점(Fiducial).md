@@ -37,7 +37,6 @@ OpenPnP가 fiducial을 찾지 못하는 경우 다음을 시도하십시오:
 5. 기준점에 대해 **body** 너비와 길이를 설정하지 말고 0으로 둡니다. 패드 정의때만 필요한 매개변수입니다.
 6. 로그 수준을 DEBUG 또는 TRACE로 변경합니다. 자세한 내용은 https://github.com/openpnp/openpnp/wiki/FAQ#how-do-i-turn-on-debug-logging을 참조하십시오.
 7. OpenPnP를 다시 시작하고 fidicual check를 다시 실행해 보십시오.
-8. After you run it there will be a new directory in your `.openpnp` [directory](https://github.com/openpnp/openpnp/wiki/FAQ#where-are-configuration-and-log-files-located) called `openpnp/org.openpnp.vision.pipeline.stages.ImageWriteDebug` and under that directory will be some images. The images show the process of trying to find the fiducials.
+8. fidicual check 실행 후 `.openpnp` [디렉토리](https://github.com/openpnp/openpnp/wiki/FAQ#where-are-configuration-and-log-files-located)에 'openpnp/org.openpnp.vision.pipeline.stages.ImageWriteDebug'라는 새 디렉토리가 있고 해당 디렉토리 아래에 이미지가 몇개 있습니다. 해당 이미지는 fiducial을 찾는 과정을 보여줍니다.
 
-  If you understand computer vision a bit, take a look at the images and see if you can find any problems. Common problems are lighting and template size related. If it doesn't help, please post your images to [the OpenPnP mailing list](http://groups.google.com/group/openpnp) and someone will try to help.
-
+  컴퓨터 비전을 조금 이해하고 있다면 이미지를 보고 문제를 찾을 수 있는지 확인하십시오. 보통 문제는 조명 및 템플릿 크기와 관련이 있습니다. 도움이 되지 않는 경우 이미지를 [OpenPnP 메일링 리스트](http://groups.google.com/group/openpnp)에 게시하면 누군가가 도와줄 것입니다.
