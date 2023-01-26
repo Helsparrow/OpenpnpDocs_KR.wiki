@@ -46,8 +46,8 @@ CvPipeline은 이미지에서 수행할 작업 목록입니다. 작업은 기본
 ## 기여자에 대한 참고사항
 **여기에 기본 설명서를 추가하는 대신 소스 코드에 주석을 추가하고 pull request를 제출하십시오. 이렇게 하면 편집기에서 문서를 볼 수 있습니다. 예를 들어 [Blur Gaussian](https://github.com/openpnp/openpnp/blob/develop/src/main/java/org/openpnp/vision/pipeline/stages/BlurGaussian.java), [Stage](https://github.com/openpnp/openpnp/blob/develop/src/main/java/org/openpnp/vision/pipeline/Stage.java), [Property](https://github.com/openpnp/openpnp/blob/develop/src/main/java/org/openpnp/vision/pipeline/Property.java) 주석문을 참조하십시오. 여기에 있던 기존 문서는 각 스테이지 개별 문서로 이동되었습니다.**
 
-## Normalize
-On color images it does RGB Max algorithm, removes shadow and looses color information.
+## 정규화
+컬러 이미지에서 정규화는 RGB Max 알고리즘을 수행하여 그림자를 제거하며 색상 정보를 제거합니다.
 ```
 R = R/(R+G+B)
 G = G/(R+G+B)
@@ -55,6 +55,7 @@ B = B/(R+G+B)
 ```
 
 ## SimpleBlobDetector
+실제로 검은색 원형을 감지하지만, 다른 것들은 작동하지 않습니다.
 Actually it detects black circles, anything other don't work.
 
 ## ScriptRun
