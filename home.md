@@ -1,5 +1,7 @@
 본 문서는 openpnp문서를 한글로 임의 번역한 문서입니다.
 
+출처 : https://github.com/openpnp/openpnp/wiki
+
 
 # OpenPnP 기술문서
 
