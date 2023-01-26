@@ -56,7 +56,6 @@ B = B/(R+G+B)
 
 ## SimpleBlobDetector
 실제로 검은색 원형을 감지하지만, 다른 것들은 작동하지 않습니다.
-Actually it detects black circles, anything other don't work.
 
 ## ScriptRun
 Example:
