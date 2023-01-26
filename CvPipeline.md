@@ -31,21 +31,20 @@ CvPipeline은 이미지에서 수행할 작업 목록입니다. 작업은 기본
 ## 결과 출력
 
 파이프라인 편집기 오른쪽에서 생성된 결과 이미지와 추가 데이터를 볼 수 있습니다. 이미지 위에 마우스를 놓으면 마우스 커서의 픽셀 좌표와 픽셀 색상이 RGB 및 HSB로 표시됩니다.
-You can view the resulting image and any additional data that was produced on the right side of the pipeline editor. Mousing over the image will display the pixel coordinates of the mouse cursor and the pixel colors in RGB and HSB.
 
 # 편집기 실행
 
-You can use the pipeline editor within OpenPnP wherever you see an "Edit Pipeline" button. You can also launch it standalone for creating pipelines outside of OpenPnP. To do that you need Java installed.
+파이프라인 "Edit Pipeline" 버튼을 볼 때마다 OpenPnP 내에서 파이프라인 편집기를 사용할 수 있습니다. 또한 OpenPnP 외부에서 파이프라인을 생성하기 위해 독립 실행형으로 실행할 수도 있습니다. 이를 위해서는 Java가 설치되어 있어야 합니다.
 
-1. Go to the OpenPnP install directory on the command line.
-2. Run `java -cp openpnp-gui-0.0.1-alpha-SNAPSHOT.jar org.openpnp.vision.pipeline.ui.StandaloneEditor`
+1. 콘솔에서 OpenPnP가 설치된 디렉토리로 이동합니다.
+2. `java -cp openpnp-gui-0.0.1-alpha-SNAPSHOT.jar org.openpnp.vision.pipeline.ui.StandaloneEditor`를 실행하세요
 
-The standalone pipeline editor has one additional leftmost panel for quickly choosing input images for an `imageRead` stage, with just a single mouse click or an `up` or `down` keypress.
+독립 실행형 파이프라인 편집기에는 마우스를 한 번 클릭하거나 '위' 또는 '아래' 키 입력으로 `imageRead` 스테이지의 입력 이미지를 빠르게 선택할 수 있는 왼쪽 패널이 하나 더 있습니다.
 
-# Stage Documentation
+# 스테이지 문서
 
-## Note to Contributors
-**Instead of adding basic documentation here, please add annotations to the source code and submit a pull request. This allows the documentation to be viewed in the editor. For an example, see [BlurGaussian](https://github.com/openpnp/openpnp/blob/develop/src/main/java/org/openpnp/vision/pipeline/stages/BlurGaussian.java) and the [Stage](https://github.com/openpnp/openpnp/blob/develop/src/main/java/org/openpnp/vision/pipeline/Stage.java) and [Property](https://github.com/openpnp/openpnp/blob/develop/src/main/java/org/openpnp/vision/pipeline/Property.java) annotations. Existing documentation that was here has been moved to the stages.**
+## 기여자에 대한 참고사항
+**여기에 기본 설명서를 추가하는 대신 소스 코드에 주석을 추가하고 pull request를 제출하십시오. 이렇게 하면 편집기에서 문서를 볼 수 있습니다. 예를 들어 [Blur Gaussian](https://github.com/openpnp/openpnp/blob/develop/src/main/java/org/openpnp/vision/pipeline/stages/BlurGaussian.java) ,[Stage](https://github.com/openpnp/openpnp/blob/develop/src/main/java/org/openpnp/vision/pipeline/Stage.java) ,[Property](https://github.com/openpnp/openpnp/blob/develop/src/main/java/org/openpnp/vision/pipeline/Property.java) 주석문을 참조하십시오. 여기에 있던 기존 문서는 각 스테이지 개별 문서로 이동되었습니다.**
 
 ## Normalize
 On color images it does RGB Max algorithm, removes shadow and looses color information.
