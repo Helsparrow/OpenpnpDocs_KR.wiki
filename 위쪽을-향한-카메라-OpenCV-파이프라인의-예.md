@@ -1,12 +1,12 @@
-## Purpose
+## 목적
 
-The upward-facing camera is used to improve the accuracy of the placement by measuring the offset of the component on the nozzle and then applying that delta to the placement operation.
+상향식 카메라는 노즐에서 부품의 오프셋을 측정한 다음 해당 델타값을 placement 작업에 적용하여 배치 정확도를 향상시키는 데 사용됩니다.
 
-## Why not the default?
+## 기본값이 아닌 이유는 무엇입니까?
 
-The default pipeline is reliant upon the disk above the part being colored green as it uses 'green-screen / chroma-key' techniques to reduce noise.  My nozzle and disk are black so my pipeline relies upon just the brightness of the object in the frame.
+기본 파이프라인은 노이즈를 줄이기 위해 '그린-스크린/크로마-키' 기술을 사용하기 때문에 부품 위의 디스크가 녹색으로 색칠되는 것에 의존합니다. 노즐과 디스크가 검은색이어서 파이프라인은 프레임에 있는 물체의 밝기에만 의존합니다.
 
-## Code
+## 코드
 
     <cv-stage class="org.openpnp.vision.pipeline.stages.ImageCapture" name="0" enabled="true" settle-first="true"/>
     <cv-stage class="org.openpnp.vision.pipeline.stages.ImageWriteDebug" name="13" enabled="true" prefix="bv_source_" suffix=".png"/>
