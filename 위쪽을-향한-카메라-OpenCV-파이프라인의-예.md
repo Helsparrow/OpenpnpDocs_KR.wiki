@@ -24,7 +24,7 @@
     <cv-stage class="org.openpnp.vision.pipeline.stages.DrawRotatedRects" name="8" enabled="true" rotated-rects-stage-name="result" thickness="2"/>
     <cv-stage class="org.openpnp.vision.pipeline.stages.ImageWriteDebug" name="15" enabled="true" prefix="bv_result_" suffix=".png"/>
 
-## Example Images from Pipeline
+## 파이프라인의 이미지 예제
 ![1206 LED](https://raw.githubusercontent.com/redvers/opencvimages/master/bv_result_5027480662176760365.png)
 ![1206 Cap](https://raw.githubusercontent.com/redvers/opencvimages/master/bv_result_876226607992064061.png)
 ![1206 YC164](https://raw.githubusercontent.com/redvers/opencvimages/master/bv_result_5347306999264825735.png)
