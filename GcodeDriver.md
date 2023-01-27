@@ -62,10 +62,9 @@ ___
 
 ### MOVE_TO_COMPLETE_REGEX
 
-**최신 버전의 OpenPnP 2.0** 및 [[최신 컨트롤러 펌웨어|모션 컨트롤러 펌웨어]]의 경우 더 이상 필요하지 않은 경우가 많습니다. TinyG 사용자는 [[펌웨어 업그레이드|모션 컨트롤러 펌웨어#tinyg]]해야 합니다. [[문제 및 솔루션 마법사]] 시스템을 사용하여 현대적인 방식으로 설정하세요.
-For **newer Versions of OpenPnP 2.0** and [[recent controller firmwares|Motion-Controller-Firmwares]], this is often no longer needed. TinyG users should [[upgrade the firmware|Motion-Controller-Firmwares#tinyg]]. Use the [[Issues and Solutions]] system to set this up in a modern way, i.e. use the [`MOVE_TO_COMPLETE_COMMAND`](https://github.com/openpnp/openpnp/wiki/GcodeDriver_Command-Reference#move_to_complete_command).
+**최신 버전의 OpenPnP 2.0** 및 [[최신 컨트롤러 펌웨어|모션 컨트롤러 펌웨어]]의 경우 더 이상 필요하지 않은 경우가 많습니다. TinyG 사용자는 [[펌웨어 업그레이드|모션 컨트롤러 펌웨어#tinyg]]해야 합니다. [[문제 및 솔루션 마법사]] 시스템을 사용하여 현대적인 방식으로 설정하세요. 즉, [`MOVE_TO_COMPLETE_COMMAND`](https://github.com/openpnp/openpnp/wiki/GcodeDriver_Command-Reference#move_to_complete_command)를 사용합니다.
 
-For **older Versions of OpenPnP** and/or older firmwares follow these instructions.
+**이전 버전의 OpenPnP** 및/또는 이전 펌웨어의 경우 다음 지침을 따르십시오.
 
 If specified, the driver will check for this regex in the responses after a move-to-command is sent and will not return until the regex is matched. This can be used to support motion controllers that return the command confirmation before movement is complete.
 
@@ -73,17 +72,17 @@ Example: `.*vel:0.00.*`
 
 ### ACTUATOR_READ_REGEX
 
-Used to parse a value from an actuator after sending a [ACTUATOR_READ_COMMAND](https://github.com/openpnp/openpnp/wiki/GcodeDriver_Command-Reference#actuator_read_command). The regex should contain a named group called Value that includes the required response value.
+[ACTUATOR_READ_COMMAND](https://github.com/openpnp/openpnp/wiki/GcodeDriver_Command-Reference#actuator_read_command)를 보낸 후 액추에이터에서 값을 파싱하는 데 사용됩니다. 정규식은 필수 응답 값을 포함하는 Value로 명명된 그룹을 포함해야 합니다.
 
-Example: `read:(?<Value>-?\d+)`
+예: `read:(?<Value>-?\d+)`
 
-This would read a response from the controller in the form of `read:255`. The regex is broken down like this:
+이것은 `read:255` 형식으로 컨트롤러의 응답을 읽습니다. 정규식은 다음과 같이 분류됩니다.
 
-1. `read:` is fixed text that the controller sends before the value.
-2. The parentheses around the rest of the regex mark everything else as the value we want to capture. This is called a capturing group.
-3. The `?<Value>` gives the capturing group the name "Value", which OpenPnP will use to read the result. This text is required to be somewhere in the regex. It must appear exactly as `?<Value>` and should be surrounded by parentheses that also include the value matching portion of the regex.
-4. `-?` allows for an optional negative sign before the value.
-5. `\d+` means one or more digits, which represent the value itself.
+1. `read:`는 컨트롤러가 값 앞에 보내는 고정 텍스트입니다.
+2. 나머지 정규식 주위의 괄호는 캡처하려는 값으로 다른 모든 것을 표시합니다. 이것을 캡처링 그룹이라고 합니다.
+3. `?<Value>`는 캡처 그룹에 OpenPnP가 결과를 읽는 데 사용할 "Value"라는 이름을 부여합니다. 이 텍스트는 정규식의 어딘가에 있어야 합니다. 정확히 `?<Value>`로 나타나야 하며 정규식의 값 일치 부분도 포함하는 괄호로 묶어야 합니다.
+4. `-?`는 값 앞에 선택적 음수 부호를 허용합니다.
+5. `\d+`는 값 자체를 나타내는 하나 이상의 숫자를 의미합니다.
 
 ### POSITION_REPORT_REGEX
 
