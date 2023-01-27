@@ -141,7 +141,7 @@ The wait time will now be added to any $-commands, regardless of whether it actu
 
 ![Add new Driver](https://user-images.githubusercontent.com/9963310/96038934-2f6d1e00-0e68-11eb-8736-12018f01a8fd.png)
 
-**이전 버전의 OpenPnP**의 경우 다음 지침을 따라하십시오.
+**이전 버전의 OpenPnP**의 경우 다음 지침을 따르십시오.
 
 Sub-Drivers allow you to interface multiple controllers by passing commands through. This can be used to control additional boards attached to your machine for functions such as feeders, actuators, conveyers, lighting, etc.
 
@@ -174,17 +174,17 @@ Here is an example sub-drivers section of the main driver configuration:
 
 **최신 버전의 OpenPnP 2.0**의 경우 GUI에서 축을 직접 매핑할 수 있습니다. [[구동 축 매핑]] 페이지를 참조하세요.
 
-For **older Versions of OpenPnP** use the following instructions.
+**이전 버전의 OpenPnP**의 경우 다음 지침을 따르십시오.
 
 If your system has more than one nozzle you will need to tell OpenPnP which axes on your controller map to which nozzles, and other devices. Axis Mapping allows you to do this, along with specifying axes that should be ignored or included for a given head mounted device. This is an advanced option and will not be used by everyone. By default OpenPnP will create a basic axis mapping configuration that will work for a single nozzle, four axis system.
 
 See [[GcodeDriver: Axis Mapping]] for the full documentation of this feature.
 
-# Visual Homing
+# 비쥬얼 호밍
 
-For **newer Versions of OpenPnP 2.0**, you can directly configure this in the GUI. See the [[Visual Homing]] page. 
+**최신 버전의 OpenPnP 2.0**의 경우 GUI에서 직접 구성할 수 있습니다. [[비쥬얼 호밍]] 페이지를 참조하십시오.
 
-For **older Versions of OpenPnP** use the following instructions.
+**이전 버전의 OpenPnP**의 경우 다음 지침을 따르십시오.
 
 GcodeDriver supports the ability to complete the homing operation using a vision check. If there is a part defined in your Parts list called `FIDUCIAL-HOME` then after GcodeDriver completes the standard homing operation (using `HOME_COMMAND`) it will do a fiducial check for the `FIDUCIAL-HOME` part and reset the home coordinates.
 
@@ -197,11 +197,11 @@ To use visual homing:
 
 If your homing fiducial is in a different location than the camera can see after homing you can change the location that is searched by adding `<homing-fiducial-location units="Millimeters" x="0.0" y="0.0" z="0.0" rotation="0.0"/>` to your driver in `machine.xml`.  Also you will need to add a G0 X Y command (fiducial X, Y coordinates) at the end of your HOME_COMMAND so after homing the machine moves to the approximate homing fiducial location.
 
-# Backlash Compensation
+# 백래시 보상
 
-For **newer Versions of OpenPnP 2.0**, you can directly configure this in the GUI. See the [[Backlash Compensation]] page. The special Gcode configuration detailed below is no longer needed.
+**최신 버전의 OpenPnP 2.0**의 경우 GUI에서 직접 구성할 수 있습니다. [[백래시 보상]] 페이지를 참조하십시오. 아래에 설명된 특수 Gcode 구성은 더 이상 필요하지 않습니다.
 
-For **older Versions of OpenPnP** use the following instructions.
+**이전 버전의 OpenPnP**의 경우 다음 지침을 따르십시오.
 
 The GcodeDriver includes basic basic backlash compensation; also known as slack compensation. When enabled, the machine will always overshoot the target position and then move back to the target at a slower rate. This has been found to resolve issues with improperly tensioned belts and other sources of backlash.
 
@@ -218,11 +218,11 @@ The way this works is that the first command moves past the target position by t
 
 More information about this feature can be found in https://github.com/openpnp/openpnp/issues/318.
 
-# Non-Squareness Compensation
+# 비 직각성 보정
 
-For **newer Versions of OpenPnP 2.0**, this is now more universally handled by linear axis transformations. See the [[Non-Squareness Compensation use case|Linear-Transformed-Axes#use-case--non-squareness-compensation]] section of the [[Linear Transformed Axes]] page. 
+**최신 버전의 OpenPnP 2.0**의 경우 이제 선형 축 변환에 의해 보다 보편적으로 처리됩니다. [[Linear Transformed Axes]] 페이지의 [[비 직각성 보상 사용 사례|Linear-Transformed-Axes#use-case--non-squareness-compensation]] 섹션을 참조하세요.
 
-For **older Versions of OpenPnP** use the following instructions.
+**이전 버전의 OpenPnP**의 경우 다음 지침을 따르십시오.
 
 No matter how well you planned your pnp machine and how well you assembled it chances are that the X and Y moving axes are not 100% perpendicular to each other. A very small 0.1° alignment error will already result in a physical offset of 0.52mm (already a bit more than the width of one 0402 component) when the head travels 300mm. 
 
