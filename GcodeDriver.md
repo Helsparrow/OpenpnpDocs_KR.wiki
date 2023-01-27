@@ -242,9 +242,9 @@ The GCodeDriver can compensate such non squareness with a "Non-Squareness Factor
 8. Repeat steps 3 to 5. This time there should be no offset. If the offset is even greater try inverting the sign of the Non-Squareness Factor. 
 
 
-# Troubleshooting
+# 문제 해결
 
-## Nozzle is Moving or Turning When Camera is Moved
+## 카메라가 움직일 때 노즐이 움직이거나 회전함
 
-If your nozzle is moving when the camera is commanded to move, especially in Z, you need to set up [[GcodeDriver: Axis Mapping]] so that the camera is not included in the Z axis. This is done by specifying only the Nozzle IDs in the Z axis instead of "*". For more information see [[GcodeDriver: Axis Mapping]].
-This solve also a limited speed of moves in the x,y,z axis, if the camera is commanded to turn and the nozzle rotates as well (rather slowly). 
+카메라가 이동 명령을 받은경우 노즐이 움직이는 경우(특히 Z방향), Z축에 카메라가 포함되지 않도록 [[GcodeDriver: 구동 축 매핑]]을 설정하셔야 합니다. 이 작업은 "*" 대신 Z축에 노즐 ID만 지정하여 수행합니다. 자세한 내용은 [[GcodeDriver: 구동 축 매핑]]을 참조하세요.
+또한 이것은 카메라가 회전하도록 명령을 받고 노즐도 회전하는 경우 x,y,z축에서 제한된 이동 속도를 해결합니다(다소 느리게).
