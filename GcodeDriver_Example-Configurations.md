@@ -229,10 +229,10 @@ void processCommand() {
   </p>
 </details>
 
-### Alex's MKS Sbase 1.3 Configuration
+### Alex의 MKS Sbase 1.3 구성
 
-This is a configuration from mailing list user Александр Зендриков. It uses an MKS Sbase controller and has two nozzles in a cam configuration.
+이것은 메일링 리스트 사용자 Александр Зендриков의 구성입니다. MKS Sbase 컨트롤러를 사용하며 캠 구성에 두 개의 노즐이 있습니다.
 
-The files can be found at https://gist.github.com/vonnieda/7a72c5d7b459f8da00e7124e1067f9e7.
+파일은 https://gist.github.com/vonnieda/7a72c5d7b459f8da00e7124e1067f9e7 에서 찾을 수 있습니다.
 
-The discussion is at https://groups.google.com/d/msgid/openpnp/f487734a-4af2-4d6a-b8d2-ef4fbe267e49%40googlegroups.com?utm_medium=email&utm_source=footer.
+토론은  https://groups.google.com/d/msgid/openpnp/f487734a-4af2-4d6a-b8d2-ef4fbe267e49%40googlegroups.com?utm_medium=email&utm_source=footer 에 있습니다.
