@@ -86,31 +86,31 @@ Example: `.*vel:0.00.*`
 
 ### POSITION_REPORT_REGEX
 
-**Note**: For [[the most common controller firmwares|Motion-Controller-Firmwares]], OpenPnP can automatically configure this regular expression for you. Use the [[Issues and Solutions]] system.
+**참고**: [[가장 일반적인 컨트롤러 펌웨어|모션 컨트롤러 펌웨어]]의 경우 OpenPnP가 이 정규식을 자동으로 구성할 수 있습니다. [[문제 및 솔루션 마법사]] 시스템을 사용하십시오.
 
-Used to parse a position report. Position reports can be sent by the controller to update OpenPnP when a move has been made outside of the program. This is particularly useful for controllers that support external jogging such as manual jog pendants.
+위치 보고를 파싱하는 데 사용됩니다. 프로그램 외부에서 이동이 이루어졌을 때 OpenPnP에 업데이트하기 위해 컨트롤러가 위치 보고서를 보낼 수 있습니다. 이는 수동 조그 펜던트와 같은 외부 조그를 지원하는 컨트롤러에 특히 유용합니다.
 
-The regex should contain a named group for each axis that it wishes to update.
+정규식은 업데이트하려는 각 축에 대해 명명된 그룹을 포함해야 합니다.
 
-Example: `<Idle,MPos:(?<x>-?\d+\.\d+),(?<y>-?\d+\.\d+),(?<z>-?\d+\.\d+),(?<rotation>-?\d+\.\d+)>`
+예: `<Idle,MPos:(?<x>-?\d+\.\d+),(?<y>-?\d+\.\d+),(?<z>-?\d+\.\d+),(?<rotation>-?\d+\.\d+)>`
 
-## Miscellaneous
+## 기타
 
 ### units
 
-The units of measure that is used by the controller. Millimeters is most common, although Meters, Centimeters, Microns, Feet, Inches, and Mils are supported as well. This is used internally to convert location data before sending moveTo commands.
+컨트롤러에서 사용하는 측정 단위입니다. 밀리미터가 가장 일반적이지만 미터, 센티미터, 미크론, 피트, 인치 및 밀도 지원됩니다. 이것은 moveTo 명령을 보내기 전에 위치 데이터를 변환하기 위해 내부적으로 사용됩니다.
 
 ### max-feed-rate
 
-The maximum feed rate value that will ever be sent in a move-to-command. The actual value sent will be less than or equal to this value.
+move-to-command에서 전송될 최대 이송 속도 값입니다. 전송되는 실제 값은 이 값보다 작거나 같습니다.
 
 ### connect-wait-time-milliseconds
 
-Number of milliseconds to wait after connecting to the serial port before sending any commands. This is useful if you have a controller that resets on connect or takes a few seconds to start responding.
+명령을 보내기 전에 직렬 포트에 연결한 후 대기하는 시간(밀리초)입니다. 이는 연결 시 재설정되는 컨트롤러가 있거나 응답을 시작하는 데 몇 초가 걸리는 경우에 유용합니다.
 
 ### backslash-escaped-characters
 
-Enable this to allow escaped character sequences to be embedded in commands. The escape format is backslash U (upper or lower case) followed by **exactly four** hexadecimal characters (upper or lower case) representing the [Unicode](https://en.wikipedia.org/wiki/List_of_Unicode_characters) character to be sent.  For example, to send a ctrl-x character (hex 18), place \u0018 in your command. The following shortcut escape sequences are also permissible:
+이스케이프 문자 시퀀스를 명령에 포함할 수 있도록 하려면 이 옵션을 활성화하십시오. 이스케이프 형식은 백슬래시 U(대문자 또는 소문자)와 [유니코드](https://en.wikipedia.org/wiki/List_of_Unicode_characters) 문자를 나타내는 **정확히 4개**의 16진수 문자(대문자 또는 소문자)가 나옵니다. 예를 들어 ctrl-x 문자(16진수 18)를 보내려면 명령에 \u0018을 입력합니다. 다음 바로 가기 이스케이프 시퀀스도 허용됩니다. 예를 들어 ctrl-x 문자(16진수)를 보내려면 명령에 \u0018을 입력합니다. 다음과 같은 바로 가기 이스케이프 시퀀스도 허용됩니다:
 * \b - backspace character, equivalent to \u0008
 * \f - form feed character, equivalent to \u000C
 * \n - line feed character, equivalent to \u000A
