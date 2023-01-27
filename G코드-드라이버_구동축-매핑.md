@@ -1,6 +1,6 @@
-# Before You Start
+# 시작하기 전에
 ___
-**Note**: With newer Versions of OpenPnP 2.0, most of the following is obsolete. Use the [[Machine Axes]], [[Mapping Axes]] and [[Transformed Axes]] GUI based setup instead. 
+**참고**: 최신 버전의 OpenPnP 2.0에서는 다음 중 대부분이 더 이상 사용되지 않습니다. 대신 [[구동 축]], [[구동 축 매핑]] 및 [[변환 축]] GUI 기반 설정을 사용하십시오. 
 ___
 
 Axis Mapping requires editing the `machine.xml` configuration file directly. Since most of OpenPnP can be configured through the GUI, this may be new to you. See https://github.com/openpnp/openpnp/wiki/FAQ#where-are-configuration-and-log-files-located for information about where to find the file.
