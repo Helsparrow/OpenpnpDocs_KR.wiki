@@ -30,19 +30,19 @@ GcodeDriver를 구성하려면 적어도 COMMAND_CONFIRM_REGEX와 하나 이상�
 
 변수 자리 표시자는 명령에 변수가 있을 때만 방출됩니다. 그렇지 않으면 간단히 텍스트에서 제거됩니다(예: `{`에서 `}`로). '형식'에는 고정 텍스트 또는 형식 지정자가 삽입된 고정 텍스트의 조합도 포함될 수 있습니다. 따라서 변수가 있는 경우에만 조건부로 정적 텍스트를 내보낼 수 있습니다. 예를 들어 축 문자가 좌표와 함께 방출되어야 하거나 전혀 방출되지 않아야 하는 경우에 유용합니다. `{X:X%.4f}`.
 
-In the commands below, if a command has variables available they are listed in a table after the command.
+아래 명령어에서 명령어에 사용 가능한 변수가 있는 경우 명령어 뒤에 해당 변수가 표에 나열됩니다.
 
-## Commands
+## 명령어
 
-See [[GcodeDriver: Command Reference]] for the full list of commands, variables and examples.
+명령어, 변수 및 예제의 전체 목록은 [[GcodeDriver: Command Reference]]를 참조하십시오.
 
-## Regular Expressions (Receiving Responses)
+## 정규 표현식(응답 수신)
 
-GcodeDriver uses Regular Expressions to parse responses from the controller. Regular Expressions are very flexible and can parse nearly any value from nearly any kind of text.
+GcodeDriver는 정규식을 사용하여 컨트롤러의 응답을 파싱합니다. 정규식은 매우 유연하며 거의 모든 종류의 텍스트에서 거의 모든 값을 구문 분석할 수 있습니다.
 
-Most of the regular expressions that GcodeDriver uses are just used to match the text, to ensure that a particular response is received. Others include special sequences to capture values from the response.
+GcodeDriver가 사용하는 대부분의 정규식은 특정 응답이 수신되도록 텍스트를 일치시키는 데 사용됩니다. 다른 항목에는 응답에서 값을 캡처하는 특수 시퀀스가 포함됩니다.
 
-[RegExr](https://regexr.com/4pvqj) is a good site to experiment with regular expressions. If you click the Explain tab it shows what each part of the expression does and the Details tab shows information about the matches and captured values.
+[RegExr](https://regexr.com/4pvqj)은 정규식을 실험하기에 좋은 사이트입니다. 설명 탭을 클릭하면 식의 각 부분이 수행하는 작업이 표시되고 세부 정보 탭에는 일치 항목 및 캡처된 값에 대한 정보가 표시됩니다.
 
 ___
 **Note**: For [[the most common controller firmwares|Motion-Controller-Firmwares]], OpenPnP can automatically configure many commands and regular expressions for you. It will use the [[axes as configured in your machine|Machine-Axes]] to compose it with the right variables. Use the [[Issues and Solutions]] system to get the proposed codes. You can always dismiss/undo them or change/expand them afterwards. 
