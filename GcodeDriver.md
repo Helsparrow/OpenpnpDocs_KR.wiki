@@ -170,9 +170,9 @@ Here is an example sub-drivers section of the main driver configuration:
 </sub-drivers>
 ```
 
-## Axis Mapping
+## 구동 축 매핑
 
-For **newer Versions of OpenPnP 2.0**, you can directly map axes in the GUI. See the [[Mapping Axes]] page.
+**최신 버전의 OpenPnP 2.0**의 경우 GUI에서 축을 직접 매핑할 수 있습니다. [[구동 축 매핑]] 페이지를 참조하세요.
 
 For **older Versions of OpenPnP** use the following instructions.
 
