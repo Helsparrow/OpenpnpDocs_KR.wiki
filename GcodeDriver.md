@@ -141,7 +141,7 @@ The wait time will now be added to any $-commands, regardless of whether it actu
 
 ![Add new Driver](https://user-images.githubusercontent.com/9963310/96038934-2f6d1e00-0e68-11eb-8736-12018f01a8fd.png)
 
-For **older Versions of OpenPnP** use the following instructions.
+**이전 버전의 OpenPnP**의 경우 다음 지침을 따라하십시오.
 
 Sub-Drivers allow you to interface multiple controllers by passing commands through. This can be used to control additional boards attached to your machine for functions such as feeders, actuators, conveyers, lighting, etc.
 
