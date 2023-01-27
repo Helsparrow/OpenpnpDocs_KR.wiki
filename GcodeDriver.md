@@ -1,17 +1,18 @@
-GcodeDriver is a universal driver that makes it possible to configure complex machines and add-on hardware such as feeders without having to write any custom driver code. All configuration is done through commands in the configuration files.
+GcodeDriver는 사용자 지정 드라이버 코드를 작성하지 않고도 피더와 같은 복잡한 기계 및 애드온 하드웨어를 구성할 수 있게 해주는 범용 드라이버입니다. 모든 구성은 구성 파일의 명령을 통해 수행됩니다.
 
-The [[GcodeAsyncDriver]] is an advanced extension of this driver. The instruction on this page still apply, but more settings are documented [[here|GcodeAsyncDriver]]. You can automatically upgrade to the advanced driver using the [[Issues and Solutions]] system, while keeping all the settings.
+[[GcodeAsyncDriver]]는 이 드라이버의 고급 확장입니다. 이 페이지의 지침은 여전히 적용되지만 [[여기|GcodeAsyncDriver]]에 더 많은 설정이 설명되어 있습니다. 모든 설정을 유지하면서 [[문제 및 솔루션 마법사]] 시스템을 사용하여 고급 드라이버로 자동 업그레이드할 수 있습니다.
 
-# Controller Specific
+# 컨트롤러 특징
 
-Please see the following pages for additional information when configuring GcodeDriver for specific controllers:
+특정 컨트롤러에 대해 GcodeDriver를 구성할 때 추가 정보는 다음 페이지를 참조하십시오:
 
 * [[Grbl]]
 * [[TinyG]]
 * [[Marlin]]
-* [Smoothie](https://makr.zone/smoothieware-new-firmware-for-pnp/500/) -- see also [Smoothie Configuration](https://smoothieware.org/configuring-smoothie)
+* [Smoothie](https://makr.zone/smoothieware-new-firmware-for-pnp/500/) -- 그 외 참고 [Smoothie Configuration](https://smoothieware.org/configuring-smoothie)
 
-# Examples
+# 예제
+커뮤니티에서 제공하는 일부 구성 예제는 [GcodeDriver: 예제 환경설정]를 참조하십시오. 컨트롤러와 일치하는 컨트롤러를 찾으면 해당 컨트롤러를 사용자 시스템의 시작점으로 사용할 수 있습니다.
 Please see [[GcodeDriver: Example Configurations]] for some community contributed example configurations. If you find one that matches your controller you can use it as a starting point for your own system.
 
 # Connection
