@@ -10,6 +10,6 @@ OpenPnP에서 'org.openpnp.machine.reference.driver.GcodeDriver' 드라이버를
 
 위에서 언급한 4축 Grbl 포크를 사용하는 경우 GcodeDriver와 함께 작동하는지 확인하기 위해 몇 가지 중요한 고려 사항이 있습니다:
 
-1. Gcode 구성에서 세미콜론으로 시작하는 주석을 제거하십시오. 예를 들어 `G21 ; Set millimeters mode'를 'G21'로 설정합니다. 이 구 버전의 Grbl은 세미콜론 주석과 호환되지 않습니다.
+1. Gcode 구성에서 세미콜론으로 시작하는 주석을 제거하십시오. 예를 들어 'G21 ; Set millimeters mode' 를 'G21'로 설정합니다. 이 구 버전의 Grbl은 세미콜론 주석과 호환되지 않습니다.
 대체 변경으로 `G21; 밀리미터 모드`를 `G21( Set millimeter mode`으로 설정하고 같은 줄에 '(' 또는 ')'를 사용하지 않습니다.
 2. Grbl에 맞게 Gcode를 변경합니다. 특히 `M82 ; Set absolute mode for extruder` 에서 extruder에 대한 absolute mode를 설정하고 `MOVE_TO_COMMAND`를 변경하여 네 번째 축에 E가 아닌 C를 사용합니다.
