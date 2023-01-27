@@ -1,9 +1,9 @@
-Example configurations for the GcodeDriver with various controllers. If you have a known working config, please post it here so that others can use it as a starting point for their machine.
+복수의 컨트롤러가 있는 GcodeDriver의 구성 예제입니다. 작동하는 것으로 알려진 구성이 있는 경우 다른 사람들이 해당 시스템의 시작점으로 사용할 수 있도록 여기에 게시하시기 바랍니다.
 
-### Sub-Driver Example
-In the video below there are two GcodeDrivers running. One is controlling the Smoothieboard running the machine and one is controlling an Arduino running a simple sketch. The video shows several feeders which use actuators to send commands to a second controller. This is intended to demonstrate how you can easily integrate additional hardware such as feeders.
+### Sub-Driver 예제
+아래 비디오에는 두 개의 GcodeDriver가 실행 중입니다. 하나는 기계를 실행하는 Smoothieboard를 제어하고 다른 하나는 간단한 스케치를 실행하는 Arduino를 제어합니다. 비디오는 액추에이터를 사용하여 두 번째 컨트롤러에 명령을 보내는 여러 피더를 보여줍니다. 이는 피더와 같은 추가 하드웨어를 쉽게 통합하는 방법을 보여주기 위한 것입니다.
 
-Demonstration Video (Pay attention to the four red LEDs at the bottom right corner): https://www.youtube.com/watch?v=0ntYOy0s_8Y
+데모 영상 (오른쪽 하단 모서리에 있는 4개의 빨간색 LED에 주목하세요): https://www.youtube.com/watch?v=0ntYOy0s_8Y
 
 <details>
   <summary>machine.xml</summary>
