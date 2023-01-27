@@ -45,7 +45,7 @@ GcodeDriver가 사용하는 대부분의 정규식은 특정 응답이 수신되
 [RegExr](https://regexr.com/4pvqj)은 정규식을 실험하기에 좋은 사이트입니다. 설명 탭을 클릭하면 식의 각 부분이 수행하는 작업이 표시되고 세부 정보 탭에는 일치 항목 및 캡처된 값에 대한 정보가 표시됩니다.
 
 ___
-**Note**: For [[the most common controller firmwares|Motion-Controller-Firmwares]], OpenPnP can automatically configure many commands and regular expressions for you. It will use the [[axes as configured in your machine|Machine-Axes]] to compose it with the right variables. Use the [[Issues and Solutions]] system to get the proposed codes. You can always dismiss/undo them or change/expand them afterwards. 
+**참고**: [[가장 일반적인 컨트롤러 펌웨어|모션 컨트롤러 펌웨어]]의 경우 OpenPnP는 많은 명령과 정규식을 자동으로 구성할 수 있습니다. [[기계에 구성된 대로 축|구동 축]]을 사용하여 올바른 변수로 구성합니다. [[문제 및 솔루션 마법사]] 시스템을 사용하여 제안된 코드를 얻으십시오. 언제든지 해제/실행 취소하거나 나중에 변경/확장할 수 있습니다.
 ___
 
 ### COMMAND_CONFIRM_REGEX
