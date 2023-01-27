@@ -137,7 +137,7 @@ The wait time will now be added to any $-commands, regardless of whether it actu
 
 ## Sub-Drivers
 
-For **newer Versions of OpenPnP 2.0**, Sub-Drivers are obsolete. You can now add multiple drivers of any type using the usual `[+]` button on the Drivers tree node. 
+**최신 버전의 OpenPnP 2.0**에서는 하위 드라이버가 더 이상 사용되지 않습니다. 이제 드라이버 트리 노드에서 일반적인 `[+]` 버튼을 사용하여 모든 유형의 여러 드라이버를 추가할 수 있습니다.
 
 ![Add new Driver](https://user-images.githubusercontent.com/9963310/96038934-2f6d1e00-0e68-11eb-8736-12018f01a8fd.png)
 
