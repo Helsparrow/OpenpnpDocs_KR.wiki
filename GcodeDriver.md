@@ -12,24 +12,23 @@ GcodeDriver는 사용자 지정 드라이버 코드를 작성하지 않고도 �
 * [Smoothie](https://makr.zone/smoothieware-new-firmware-for-pnp/500/) -- 그 외 참고 [Smoothie Configuration](https://smoothieware.org/configuring-smoothie)
 
 # 예제
-커뮤니티에서 제공하는 일부 구성 예제는 [GcodeDriver: 예제 환경설정]를 참조하십시오. 컨트롤러와 일치하는 컨트롤러를 찾으면 해당 컨트롤러를 사용자 시스템의 시작점으로 사용할 수 있습니다.
-Please see [[GcodeDriver: Example Configurations]] for some community contributed example configurations. If you find one that matches your controller you can use it as a starting point for your own system.
+커뮤니티에서 제공하는 일부 구성 예제는 [[GcodeDriver: 예제 환경설정]]를 참조하십시오. 컨트롤러와 일치하는 컨트롤러를 찾으면 해당 컨트롤러를 사용자 시스템의 시작점으로 사용할 수 있습니다.
 
-# Connection
+# 연결
 
 ![Driver Connection](https://user-images.githubusercontent.com/9963310/116818952-317d9c80-ab6e-11eb-9485-15b33abb363a.png)
 
-Connect the driver to your controller. 
+컨트롤러에 드라이버를 연결하세요.
 
-# Configuration
+# 환경설정
 
-To configure the GcodeDriver it is necessary to at least set a COMMAND_CONFIRM_REGEX and one or more commands. The COMMAND_CONFIRM_REGEX is a regular expression that the driver will use to match responses from the controller. When the response matches it considers a command to be complete. Defining commands tells the driver what to send to your controller when OpenPnP wants to perform a certain action.
+GcodeDriver를 구성하려면 적어도 COMMAND_CONFIRM_REGEX와 하나 이상의 명령을 설정해야 합니다. COMMAND_CONFIRM_REGEX는 드라이버가 컨트롤러의 응답을 일치시키기 위해 사용하는 정규식입니다. 응답이 일치하면 명령이 완료된 것으로 간주됩니다. 명령을 정의하면 OpenPnP가 특정 작업을 수행하려는 경우 컨트롤러로 보낼 내용이 드라이버에 표시됩니다.
 
-## Variable Substitution
+## 변수 치환
 
-All of the commands support variable substitution. Variables placeholders are in the form of `{VariableName:Format}`. The variable names available to each command are listed with the command below. The format is a [Java style format string](https://docs.oracle.com/javase/7/docs/api/java/util/Formatter.html), similar to printf. If no format is specified the format defaults to `%s`, which simply converts the variable's value to a string. 
+모든 명령은 변수 치환을 지원합니다. 변수 자리 표시자는 `{VariableName:Format}` 형식입니다. 각 명령에 사용할 수 있는 변수 이름은 아래 명령과 함께 나열됩니다. 형식은 printf와 유사한 [Java 스타일 형식 문자열](https://docs.oracle.com/javase/7/docs/api/java/util/Formatter.html)입니다. 형식이 지정되지 않은 경우 형식은 `%s`로 기본 설정되며 이는 단순히 변수의 값을 문자열로 변환합니다.
 
-The variable placeholder will only be emitted when the variable is present in the command, otherwise it is simply removed from the text, i.e. from `{` to `}`. Note, the `Format` can also contain fixed text or a combination of fixed text with a format specifier inserted. Therefore you can conditionally emit static text only when the variable is present. This is useful when for instance the axis letter must be emited together with a coordinate or not at all, e.g. `{X:X%.4f}`. 
+변수 자리 표시자는 명령에 변수가 있을 때만 방출됩니다. 그렇지 않으면 간단히 텍스트에서 제거됩니다(예: `{`에서 `}`로). '형식'에는 고정 텍스트 또는 형식 지정자가 삽입된 고정 텍스트의 조합도 포함될 수 있습니다. 따라서 변수가 있는 경우에만 조건부로 정적 텍스트를 내보낼 수 있습니다. 예를 들어 축 문자가 좌표와 함께 방출되어야 하거나 전혀 방출되지 않아야 하는 경우에 유용합니다. `{X:X%.4f}`.
 
 In the commands below, if a command has variables available they are listed in a table after the command.
 
