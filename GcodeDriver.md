@@ -50,18 +50,19 @@ ___
 
 ### COMMAND_CONFIRM_REGEX
 
-The driver uses this regex to look for responses from the controller. After sending a command it will wait for a line that matches this regex before considering the command complete. For many controllers this is simply `ok`, although since some controllers send additional information with command results it's better to use `^ok.*`.
+드라이버는 이 정규식을 사용하여 컨트롤러의 응답을 찾습니다. 명령을 보낸 후 명령 완료를 고려하기 전에 이 정규식과 일치하는 줄을 기다립니다. 많은 컨트롤러에서 이는 단순히 `ok`이지만 일부 컨트롤러는 명령 결과와 함께 추가 정보를 전송하므로 `^ok.*`을 사용하는 것이 좋습니다.
 
-If your controller does not return an OK following the value returned from the ACTUATOR_READ_COMMAND, then it will be necessary to include this response here as well. For example:  "^(ok)|(Read:).*".
+컨트롤러가 ACTUATOR_READ_COMMAND에서 반환된 값 다음에 OK를 반환하지 않으면 여기에 이 응답도 포함해야 합니다. 예: "^(ok)|(Read:).*".
 
 ### COMMAND_ERROR_REGEX
 
-The driver uses this regex to check for errors in responses from the controller. If the regex is set, and it matches one of the responses an error will be thrown and the response message included. If your controller is able to send errors for invalid or improper commands, you can use this regex to make sure OpenPnP will stop when an error is received.
+드라이버는 이 정규식을 사용하여 컨트롤러의 응답 오류를 확인합니다. 정규식이 설정되고 응답 중 하나와 일치하면 오류가 발생하고 응답 메시지가 포함됩니다. 컨트롤러가 유효하지 않거나 부적절한 명령에 대한 오류를 보낼 수 있는 경우 이 정규식을 사용하여 오류가 수신될 때 OpenPnP가 중지되도록 할 수 있습니다.
 
-Example: `^error:.*`
+예: `^error:.*`
 
 ### MOVE_TO_COMPLETE_REGEX
 
+**최신 버전의 OpenPnP 2.0** 및 [[최신 컨트롤러 펌웨어|모션 컨트롤러 펌웨어]]의 경우 더 이상 필요하지 않은 경우가 많습니다. TinyG 사용자는 [[펌웨어 업그레이드|모션 컨트롤러 펌웨어#tinyg]]해야 합니다. [[문제 및 솔루션 마법사]] 시스템을 사용하여 현대적인 방식으로 설정하세요.
 For **newer Versions of OpenPnP 2.0** and [[recent controller firmwares|Motion-Controller-Firmwares]], this is often no longer needed. TinyG users should [[upgrade the firmware|Motion-Controller-Firmwares#tinyg]]. Use the [[Issues and Solutions]] system to set this up in a modern way, i.e. use the [`MOVE_TO_COMPLETE_COMMAND`](https://github.com/openpnp/openpnp/wiki/GcodeDriver_Command-Reference#move_to_complete_command).
 
 For **older Versions of OpenPnP** and/or older firmwares follow these instructions.
