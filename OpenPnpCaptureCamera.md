@@ -10,11 +10,11 @@ OpenPnpCaptureCamera는 Niels Moseley의 [openpnp-capture](https://github.com/op
 2. 카메라별 탭을 선택합니다.
 3. 일반 섹션까지 아래로 스크롤하고 format 드롭다운을 클릭합니다.
     ![screen shot 2018-09-10 at 9 03 09 pm](https://user-images.githubusercontent.com/1182323/45333843-b76ff380-b53d-11e8-9e70-82352408ce90.png)
-4. 포맷 목록에서 해상도와 FPS 요구 사항을 충족하는 **압축** 포맷을 찾습니다. 드롭다운에 압축된 포맷이 없으면 다른 카메라로 변경해야 합니다([무엇을 빌드해야 하나요](https://github.com/openpnp/openpnp/wiki/FAQ) 참조를 권장) 또는 각 카메라를 자체 USB 호스트 포트에 배치합니다.
+4. 포맷 목록에서 해상도와 FPS 요구 사항을 충족하는 **압축** 포맷을 찾습니다. 드롭다운에 압축된 포맷이 없으면 다른 카메라로 변경해야 합니다([무엇을 빌드해야 하나요](https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/%EC%A0%9C%EC%9E%91-FAQ#%EB%AC%B4%EC%97%87%EC%9D%84-%EB%A7%8C%EB%93%A4%EC%96%B4%EC%95%BC-%ED%95%98%EB%82%98%EC%9A%94) 참조를 권장) 또는 각 카메라를 자체 USB 호스트 포트에 배치합니다.
 
-# Camera Properties
+# 카메라 특성
 
-Depending on the make and model of your camera, different properties will be available/enabled. [[Issues and Solutions]] will suggest some advice setting correct properties. 
+카메라 제조사 및 모델에 따라 다양한 속성을 사용/활성화할 수 있습니다. [[문제 및 솔루션 마법사]]는 올바른 속성을 설정하는 몇 가지 조언을 제안합니다.
 
 Generally, **Auto** settings should be avoided, as they lead to unstable conditions for computer vision. We need to be able to set stable thresholds, e.g. for brightness, color hue, saturation etc. which is not possible if they fluctuate between camera subjects. If your camera does not support switching off automatic exposure, consider replacing it. Seriously. 
 
