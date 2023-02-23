@@ -1,53 +1,53 @@
-# Setup
+# 설치
 
-## Tape Strip Orientation
+## 테이프 스트립 방향
 
-When setting the reference hole and second hole on ReferenceStripFeeder either manually or using Auto Setup, you have to choose your reference and second hole or part according to the standards used in SMT tape. Primarily this means that the reference hole should be the first hole 2mm from the first part in the direction of travel.
+ReferenceStripFeeder에 참조 구멍과 두 번째 구멍을 수동으로 또는 자동 설정을 사용하여 설정할 때 SMT 테이프에서 사용되는 표준에 따라 참조 구멍과 두 번째 구멍 또는 부품을 선택해야 합니다. 기본적으로 이것은 참조 구멍이 이동 방향의 첫 번째 부품에서 2mm 떨어진 첫 번째 구멍이어야 함을 의미합니다.
 
-For ReferanceStripFeeder the ‘Direction of Travel’ and ‘Direction of Feed’ are confusing since nothing is being fed; the tape is fixed to a location.
- With the tape laid vertically if the holes are on the left of the part the Direction of Travel is from the top to the bottom, North to South. If the holes are on the right of the part the Direction of Travel is from the bottom to the top, South to North. 
- With the tape laid horizontally if the holes are on the bottom of the part the Direction of Travel is from the left to the right, West to East. If the holes are on the top of the part the Direction of Travel is from the right to the left, East to West. 
- The tape can be in any orientation on the table but the direction of travel along the tape always follows this rule. See the image below for clarification:
+Reference Strip Feeder의 경우 '이동 방향'과 '공급 방향'이 혼동됩니다. 아무 것도 공급되지 않고 테이프가 위치에 고정되어 있기 때문입니다.
+부품 왼쪽에 구멍이 있는 경우 테이프를 수직으로 배치하면 이동 방향이 위에서 아래로, 북쪽에서 남쪽으로 이동합니다. 부품의 오른쪽에 구멍이 있는 경우 이동 방향은 아래에서 위로, 남쪽에서 북쪽으로 이동합니다.
+부품 하단에 구멍이 있는 경우 테이프를 수평으로 배치하면 이동 방향이 왼쪽에서 오른쪽, 서쪽에서 동쪽으로 이동합니다. 부품 상단에 구멍이 있는 경우 이동 방향은 오른쪽에서 왼쪽, 동쪽에서 서쪽입니다.
+테이프는 테이블의 모든 방향에 있을 수 있지만 테이프를 따라 이동하는 방향은 항상 이 규칙을 따릅니다. 자세한 내용은 아래 이미지를 참조하십시오:
 
 ![strip feeder orientation](https://user-images.githubusercontent.com/3868450/34457250-6b69f62a-edab-11e7-8030-0eeed21a9692.png)
 
 ## CvPipeline
 
-A CvPipeline can be customized to clean up the camera image for improved recognition. The pipeline can be configured by clicking Edit Pipeline in the feeders configuration.
+CvPipeline을 사용자 지정하여 카메라 이미지를 정리하여 인식을 개선할 수 있습니다. 피드 구성에서 파이프라인 편집을 클릭하여 파이프라인을 구성할 수 있습니다.
 
-The final pipeline stage (with detected circles) should have the name 'results' (plural, lower-case, no quotes). For detecting the feeding circles in the tape, DetectFixedCirclesHough should be used - if it isn't finding the correct circles either your camera's units-per-pixel is set incorrectly or you need to do further clean up of the camera image first.
+테이프의 feeding circle을 감지하기 위해 "DetectFixedCirclesHough"를 선택합니다 - 그러나 올바른 원을 찾지 못하면 카메라의 픽셀당 단위가 잘못 설정되어 있거나 먼저 카메라 이미지를 추가로 정리해야 합니다.
 
-During the feeder setup wizard, the strip feeder hole debug colors are as follows:
+피더 설정 마법사에서 스트립 피더 구멍 디버그 색상은 다음과 같습니다:
 
-* Red are any holes that are found.
-* Orange are holes that passed the distance check but failed the line check. **
-* Blue are holes that passed the line check but are considered superfluous. **
-* Green passed all checks and are considered good.
+* 빨간색은 발견된 구멍입니다.
+* 주황색은 거리 검사를 통과했지만 라인 검사를 통과하지 못한 구멍입니다. **
+* 파란색은 라인 검사를 통과했지만 불필요한 것으로 간주되는 구멍입니다. **
+* 녹색은 모든 검사를 통과했으며 양호한 것으로 간주됩니다.
 
-** - only displayed when Alt/Option is held down when the setup wizard is started.
+** - 설치 마법사가 시작될 때 Alt/Option을 누르고 있을 때만 표시됩니다.
 
-## Z and Pick Height
+## Z 및 픽업 높이
 
-When picking from the strip feeder, OpenPnP will lower the nozzle to the Z value specified on the first reference hole. The Z value for the second reference hole is ignored.
+스트립 피더에서 부품을 들어올릴 때, OpenPnP는 노즐을 첫 번째 기준 홀에 지정된 Z 값으로 내립니다. 두 번째 기준 홀의 Z 값은 무시됩니다.
 
-## Rotation in Tape
-To pick up parts taking the right angle into account it has to be set in "Rotation in Tape". 
+## 테이프 회전
+올바른 각도를 고려하여 부품을 픽업하려면 "Rotation in Tape"에서 설정해야 합니다.
 
-The **Rotation in Tape** setting must be interpreted relative to the tape's orientation, regardless of how the feeder/tape is oriented on the machine. 
+**Rotation in Tape** 설정은 피더/테이프의 방향에 관계없이 테이프의 방향에 따라 해석해야 합니다.
 
-Proceed as follows:
+다음과 같이 진행하세요:
 
-1. Look at the **neutral** upright orientation of the part package/footprint as drawn inside your E-CAD **library**.
-1. ⚠ Double-check you are in the **library**, do **not** look at the part in the project PCB, this is **not neutral!**  
-1. Note how pin 1, polarity, cathode etc. are oriented. 
-   This is your 0° for the part. 
+1. E-CAD **라이브러리* 내부에 그려진 부품 패키지/풋프린트의 **neutral** 수직 방향을 확인합니다.
+1. ⚠ **라이브러리**에 있는지 다시 한번 확인하고 프로젝트 PCB의 부품을 **보지 마세요**. 이것은 **neutral이 아닙니다!**
+1. 핀 1, 극성, 양극 등의 방향을 확인합니다.
+   이것이 부품의 0°입니다.
 
    ![library part](https://user-images.githubusercontent.com/9963310/173001959-d0b8e036-c73d-4e39-99ec-589f6b16d32c.png)
 
-1. Look at the tape so that the sprocket holes are on top. 
-   This is your 0° tape orientation (EIA-481 industry standard). 
-1. Determine how the part is rotated inside the tape pocket, relative from its upright orientation in (1). Positive rotation goes counter-clockwise, negative clockwise.
-   This is the **Rotation in Tape**.
+1. 스프로킷 구멍이 위를 보도록 테이프를 봅니다.
+   이것은 0° 테이프 방향입니다(EIA-481 산업 표준).
+1. 테이프 포켓 내부에서 부품이 어떻게 회전하는지 확인합니다, (1)의 수직 방향에서 상대적입니다. 양의 회전은 시계 반대 방향으로, 음의 회전은 시계 반대 방향으로 진행됩니다.
+   이것은 **Rotation in Tape** 입니다.
 
    ![Rotation in Tape](https://user-images.githubusercontent.com/9963310/173055769-d776d177-b013-498e-8371-d631e43f1bb4.png)
 
