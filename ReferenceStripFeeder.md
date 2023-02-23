@@ -38,7 +38,7 @@ CvPipeline을 사용자 지정하여 카메라 이미지를 정리하여 인식�
 다음과 같이 진행하세요:
 
 1. E-CAD **라이브러리* 내부에 그려진 부품 패키지/풋프린트의 **neutral** 수직 방향을 확인합니다.
-1. ⚠ **라이브러리**에 있는지 다시 한번 확인하고 프로젝트 PCB의 부품을 **보지 마세요**. 이것은 **neutral이 아닙니다!**
+1. ⚠ **라이브러리**에 있는지 다시 한번 확인하고 프로젝트 PCB의 부품을 **보지 마세요**. PCB 편집기상의 부품은 **neutral이 아닙니다!**
 1. 핀 1, 극성, 양극 등의 방향을 확인합니다.
    이것이 부품의 0°입니다.
 
@@ -51,26 +51,26 @@ CvPipeline을 사용자 지정하여 카메라 이미지를 정리하여 인식�
 
    ![Rotation in Tape](https://user-images.githubusercontent.com/9963310/173055769-d776d177-b013-498e-8371-d631e43f1bb4.png)
 
-1. Our example has a 90° clockwise rotation from its upright orientation in (1), so the correct **Rotation in Tape** is -90°. 
-1. ⚠ If your OpenPnP versions is older than 2022-06-10 (check Help/About), the meaning of this rotation was not yet conformant to the EIA-481 industry standard. Add 90° to **Rotation in Tape**, if you have an older Version! And don't worry, the **Rotation in Tape** will be automatically adjusted when you upgrade to a newer OpenPnP version, later.
+1. 이 예에서는 (1)의 수직 방향에서 시계 방향으로 90° 회전하므로 올바른 **Rotation in Tape**은 -90°입니다.
+1. ⚠ OpenPnP 버전이 2022-06-10보다 오래된 경우(도움말/정보 확인), 이 순환의 의미는 아직 EIA-481 산업 표준을 준수하지 않습니다. 이전 버전이 있는 경우 **Rotation in Tape**에 90°를 추가하십시오! 또한 **Rotation in Tape*는 나중에 새로운 OpenPnP 버전으로 업그레이드할 때 자동으로 조정됩니다.
 
 
-## Video Tutorials
+## 비디오 튜토리얼
 
-* Strip Feeder Auto Setup: https://www.youtube.com/watch?v=Fs-SwSq5AZw
+* 스트립 피더 자동 설치 : https://www.youtube.com/watch?v=Fs-SwSq5AZw
 
-# Troubleshooting
+# 문제 해결
 
 ## "Unable to locate reference hole. End of strip?" 
 
-This error usually occurs when the strip feeder vision system cannot find the next tape hole. The most common causes of this problem are incorrect units per pixel settings on the camera and poor lighting.
+해당 오류는 보통 스트립 피더 비전 시스템이 다음 테이프 구멍을 찾지 못할 때 발생합니다. 이 문제의 가장 일반적인 원인은 카메라의 픽셀당 단위 설정이 잘못되고 조명이 좋지 않기 때문입니다.
 
-See https://github.com/openpnp/openpnp/wiki/Setup-and-Calibration_General-Camera-Setup#set-units-per-pixel to set and verify the units per pixel settings and make sure your camera is getting enough light. There should be strong contrast between the tape itself and the holes. The feeders CvPipeline can be adjusted to help address issues with your particular setup of camera and lighting, however in general it's best to start with a good hardware setup.
+픽셀당 단위 설정을 설정 및 확인하고 카메라의 빛이 충분한지 확인하려면 https://github.com/Helsparrow/OpenpnpDocs_KR/wiki/%EC%84%A4%EC%B9%98-%EB%B0%8F-%EA%B5%90%EC%A0%95_%EC%9D%BC%EB%B0%98-%EC%B9%B4%EB%A9%94%EB%9D%BC-%EC%84%A4%EC%B9%98#%ED%94%BD%EC%85%80%EB%8B%B9-%EB%8B%A8%EC%9C%84%EC%84%A4%EC%A0%95을 참조하십시오. 테이프 자체와 구멍 사이에는 강한 대비가 있어야 합니다. 특정 카메라 및 조명 설정과 관련된 문제를 해결하는 데 도움이 되도록 피더 CvPipeline을 조정할 수 있지만 일반적으로 좋은 하드웨어 설정으로 시작하는 것이 가장 좋습니다.
 
-A good way to check that your units per pixel settings are correct is to right click the camera view and turn on the following options:
+픽셀당 단위 설정이 올바른지 확인하는 좋은 방법은 카메라 화면을 마우스 오른쪽 단추로 클릭하고 다음 옵션을 켜는 것입니다:
 * Reticle -> Fiducial
 * Reticle -> Options -> Units -> Millimeters
 * Reticle -> Options -> Shape -> Circle
 * Reticle -> Options -> Size -> 1.5
 
-With these settings you should see a small circle appear in the camera view. This is a 1.5mm circle. If you line this circle up with a tape hole it should appear exactly the same size. If it doesn't, you need to adjust your units per pixels settings.
+이러한 설정을 사용하면 카메라 보기에 작은 원이 표시됩니다. 이것은 1.5mm 원입니다. 이 원을 테이프 구멍과 함께 정렬하면 크기가 정확히 동일하게 표시됩니다. 그렇지 않으면 픽셀당 단위 설정을 조정해야 합니다.
